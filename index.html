@@ -63,6 +63,12 @@ h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1;margin:12p
 .did h4{font-size:15px;margin-bottom:12px}
 .did li{list-style:none;padding:12px 0 12px 24px;border-top:1px solid rgba(255,255,255,.14);position:relative;font-size:14px;color:#e8e8e4}
 .did li:before{content:"→";position:absolute;left:0;color:var(--accent)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:8px;padding-bottom:8px;scroll-margin-top:80px}
+.jump .eyebrow{margin-right:8px}
+.jump a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:13px;font-weight:600;text-decoration:none}
+.jump a i{font-style:normal;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px}
+section.proj{scroll-margin-top:64px}
+.shots:empty{display:none}.split:has(.shots:empty){grid-template-columns:1fr}
 .others{padding:80px 0;border-bottom:1px solid var(--line)}
 .ohead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
 .ohead h2{font-size:clamp(32px,4vw,48px)}
@@ -128,31 +134,23 @@ let h=`<header class="hero wrap"><div class="eyebrow">Portfolio · ${esc(D.fullN
 <p class="lead">Mình xây và vận hành kênh social cho doanh nghiệp B2B, khách sạn, giáo dục và nghệ thuật: từ lên kế hoạch, viết, thiết kế, chụp, dựng video đến đọc số liệu. Hiện làm Social Media full-time tại SNDQ.</p>
 <div class="cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" href="#lien-he">Liên hệ mình</a></div>
 <div class="stats">${D.heroStats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div></header>
-<div id="du-an"></div>`;
+<div id="du-an" class="wrap jump"><span class="eyebrow">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.name)}</a>`).join("")}</div>`;
 
 D.featured.forEach((p,i)=>{
-  const media=(p.media||[]).map(embed).join("") || (p.shots||[]).map(s=>`<div class="card img"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.card').remove()" data-lb data-label="${esc(s.label)}"></div>`).join("");
-  h+=`<section class="proj"><div class="wrap">
-  <div class="ph"><div><div class="tag"><i style="background:${p.ink}">0${i+1}</i>${esc(p.period)}</div><h2>${esc(p.name)}</h2><div class="role" style="color:${p.ink}">${esc(p.role)}</div></div><p class="ctx">${esc(p.context)}</p></div>
-  <div class="sub">Phần 1 · Nội dung thật</div>
-  <div class="stage" style="background:${p.tint}"><div class="reel">${media}</div></div>
+  const media=(p.media||[]).map(embed).join("");
+  h+=`<section class="proj" id="${esc(p.id)}"><div class="wrap">
+  <div class="ph"><div><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div><h2>${esc(p.name)}</h2><div class="role" style="color:${p.ink}">${esc(p.role)}</div></div><p class="ctx">${esc(p.context)}</p></div>
+  ${media?`<div class="sub">Phần 1 · Nội dung thật</div>
+  <div class="stage" style="background:${p.tint}"><div class="reel">${media}</div></div>`:""}
   ${p.caption?`<p class="quote">“${esc(p.caption)}”</p><small>Caption tiêu biểu · ${esc(p.name)}</small>`:""}
-  <div class="sub">Phần 2 · Số liệu</div>
+  <div class="sub">${media?"Phần 2 · ":""}Số liệu</div>
   <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b style="color:${p.ink}">${esc(k.value)}</b><div class="l">${esc(k.label)}</div><div class="n">${esc(k.note)}</div></div>`).join("")}</div>
   <div class="split"><div class="shots">${(p.shots||[]).map(shotBtn).join("")}</div>
   <div class="did"><h4>Mình đã làm gì để ra kết quả này</h4><ul>${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div>
   </div></section>`;
 });
 
-h+=`<section class="others"><div class="wrap"><div class="ohead"><h2>Các dự án khác</h2><span class="eyebrow">Nội dung thật & số liệu tóm tắt</span></div><div class="grid">`;
-D.others.forEach((o,i)=>{
-  const media=(o.media||[]).map(embed).join("") || (o.shots||[]).slice(0,1).map(s=>`<div class="card img"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.card').remove()" data-lb data-label="${esc(s.label)}"></div>`).join("");
-  h+=`<article class="oc">${media?`<div class="media" style="background:${o.tint}">${media}</div>`:""}
-  <div class="body"><div class="per" style="margin-top:16px">${esc(o.period)}</div><h3>${esc(o.name)}</h3><div class="ty" style="color:${o.ink}">${esc(o.type)}</div><p>${esc(o.line)}</p>
-  <div class="chips">${o.stats.map(s=>`<div class="chip" style="background:${o.tint}"><b style="color:${o.ink}">${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join("")}</div>
-  ${(o.shots||[]).length?`<button class="more" data-group="${i}">Xem ảnh số liệu gốc (${o.shots.length})</button>`:""}</div></article>`;
-});
-h+=`</div></div></section>
+h+=`
 <section class="wrap about" id="ve-minh"><h2>Về mình</h2><div><p class="lead">${esc(D.about)}</p><div class="pills">${D.skills.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div></section>
 <footer id="lien-he"><div class="wrap"><div class="eyebrow" style="color:#bdb6aa">${esc(D.lookingFor)}</div>
 <h2>Cần người làm social cho thương hiệu của bạn? <em>Nói chuyện nhé.</em></h2>
@@ -166,8 +164,6 @@ function open(src,label){lb.querySelector("img").src=src;lb.querySelector("p").t
 document.addEventListener("click",e=>{
   const s=e.target.closest(".shot"); if(s) return open(s.dataset.src,s.dataset.label);
   const im=e.target.closest("[data-lb]"); if(im) return open(im.src,im.dataset.label);
-  const m=e.target.closest(".more"); if(m){const g=D.others[m.dataset.group].shots; let k=0; open(g[0].src,g[0].label+(g.length>1?` (1/${g.length} · bấm để xem tiếp)`:""));
-    lb.onclick=ev=>{k++; if(k>=g.length){lb.classList.remove("on");lb.onclick=null;return} ev.stopPropagation(); open(g[k].src,g[k].label+` (${k+1}/${g.length})`)}; return}
   if(e.target.closest("#lb")&&!lb.onclick) lb.classList.remove("on");
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){lb.classList.remove("on");lb.onclick=null}});
