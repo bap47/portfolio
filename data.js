@@ -35,10 +35,16 @@ window.PORTFOLIO = {
       period: "03/2026 – nay",
       tint: "#E9EEFB", ink: "#2346C9",
       context: "Nền tảng phần mềm quản lý tòa nhà cho khách hàng B2B tại Bỉ. Mình xây dựng và triển khai nội dung LinkedIn, Facebook và Instagram.",
-      media: [
-        "https://www.instagram.com/reel/DV329E1Fa0n/",
-        "https://www.instagram.com/reel/DcJeLIpJHZu/",
-        "https://www.instagram.com/reel/DW9QYjXDcK0/"
+      videos: [
+        "https://www.instagram.com/reel/DeuNoFepr5c/",
+        "https://www.instagram.com/reel/DW9QYjXDcK0/",
+        "https://www.instagram.com/reel/DcJeLIpJHZu/"
+      ],
+      posts: [
+        "https://www.instagram.com/p/DVWeH_bDd73/",
+        "https://www.instagram.com/p/DbqklW8js6Y/",
+        "https://www.instagram.com/p/DbJGP9SDzyi/",
+        "https://www.instagram.com/p/DZITIzHgab6/"
       ],
       caption: "",
       kpis: [
@@ -65,11 +71,17 @@ window.PORTFOLIO = {
       period: "10/2025 – nay",
       tint: "#FBEDE7", ink: "#C2410C",
       context: "Doanh nghiệp sản xuất đồng phục và quà tặng doanh nghiệp. Mình xây hệ thống kênh số từ đầu: Facebook, Instagram, TikTok, bộ nhận diện hình ảnh và website (tự phát triển, quản lý tên miền, triển khai qua GitHub).",
-      media: [
+      videos: [
         "https://www.tiktok.com/@truefituniform/video/7688739680833047829",
         "https://www.tiktok.com/@truefituniform/video/7703804113712205077",
         "https://www.instagram.com/reel/Dd3kbENiMQh/",
-        "https://www.instagram.com/p/Da2nDIgCdKD/"
+        "https://www.instagram.com/reel/DfPQd0mznvM/"
+      ],
+      posts: [
+        "https://www.instagram.com/p/DcI_PAODSos/",
+        "https://www.instagram.com/p/Da2nDIgCdKD/",
+        "https://www.instagram.com/p/DgwgQSjkj5s/",
+        "https://www.instagram.com/p/Df7IB-YFOWk/"
       ],
       caption: "",
       kpis: [
@@ -99,9 +111,16 @@ window.PORTFOLIO = {
       period: "11/2024 – nay",
       tint: "#F4EEE3", ink: "#8A5A12",
       context: "Khách sạn. Mình quản lý fanpage và toàn bộ quy trình sản xuất nội dung: thiết kế, chụp ảnh, dựng video.",
-      media: [
-        "https://www.instagram.com/reel/DcD31uKEsuq/",
-        "https://www.instagram.com/reel/Dcn_0OfvTA-/"
+      videos: [
+        "https://www.instagram.com/reel/DDPEJ7SynFc/",
+        "https://www.instagram.com/reel/DEzwR8-Pk4F/",
+        "https://www.instagram.com/reel/DDhHHi5Pg-Z/",
+        "https://www.instagram.com/reel/DcD31uKEsuq/"
+      ],
+      posts: [
+        "https://www.instagram.com/p/DIeBQatSlYX/",
+        "https://www.instagram.com/p/DEhvzAlvbLa/",
+        "https://www.instagram.com/p/DItZMd1S7k_/"
       ],
       caption: "",
       kpis: [
@@ -127,10 +146,17 @@ window.PORTFOLIO = {
       period: "12/2024 – 12/2025",
       tint: "#E6F4EE", ink: "#127A52",
       context: "Nền tảng tạo website không cần lập trình, hướng đến doanh nghiệp nhỏ. Mình làm chiến lược nội dung cho Facebook, Instagram và TikTok.",
-      media: [
-        "https://www.tiktok.com/@gridifydotio/photo/7564724144315600148",
+      videos: [
         "https://www.tiktok.com/@gridifydotio/video/7533678557235629320",
+        "https://www.instagram.com/reel/DDrnsNxyqzs/",
+        "https://www.instagram.com/reel/DDe6u9iJ8q6/",
         "https://www.instagram.com/reel/DMAe7ATp6H4/"
+      ],
+      posts: [
+        "https://www.tiktok.com/@gridifydotio/photo/7564724144315600148",
+        "https://www.instagram.com/p/DDuM83KB_4Y/",
+        "https://www.instagram.com/p/DDmT6i-Jgcg/",
+        "https://www.instagram.com/p/DD9xbHjyPt1/"
       ],
       caption: "",
       kpis: [
@@ -251,9 +277,15 @@ window.PORTFOLIO = {
       period: "10/2024 – 06/2025",
       tint: "#F1ECFA", ink: "#6941C6",
       context: "Ứng dụng viết nhật ký. Mình xây dựng fanpage từ đầu.",
-      media: [
+      videos: [
+        "https://www.instagram.com/reel/DCeM8MCyGie/",
         "https://www.instagram.com/reel/DCoiOs2y2XH/",
         "https://www.instagram.com/reel/DDZYwvBS_or/"
+      ],
+      posts: [
+        "https://www.instagram.com/p/DB6Hk2UypoT/",
+        "https://www.instagram.com/p/DDHb888ycbp/",
+        "https://www.instagram.com/p/DDPDc5xSc9j/"
       ],
       caption: "",
       kpis: [
