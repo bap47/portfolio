@@ -115,7 +115,7 @@ function embed(u){
   let m;
   if((m=u.match(/tiktok\.com\/.*\/(video|photo)\/(\d+)/))){
     const src=m[1]==="photo"?`https://www.tiktok.com/embed/v2/${m[2]}`:`https://www.tiktok.com/player/v1/${m[2]}?description=1&music_info=0&rel=0`;
-    return `<div class="card tt${m[1]==="photo"?" ttp":""}"><iframe loading="lazy" src="${src}" allow="fullscreen; encrypted-media" allowfullscreen title="TikTok"></iframe></div>`;}
+    return `<div class="card tt${m[1]==="photo"?" ttp":""}"><iframe loading="lazy" src="${src}" allow="autoplay; fullscreen; encrypted-media" allowfullscreen title="TikTok"></iframe></div>`;}
   if((m=u.match(/instagram\.com\/(?:[^/]+\/)?(p|reel|tv)\/([\w-]+)/)))
     return `<div class="card ig"><iframe loading="lazy" src="https://www.instagram.com/${m[1]}/${m[2]}/embed" title="Instagram"></iframe></div>`;
   if(/facebook\.com|fb\.watch/.test(u)){
@@ -123,7 +123,7 @@ function embed(u){
     const p=vid?"video":"post";
     return `<div class="card fb"><iframe loading="lazy" src="https://www.facebook.com/plugins/${p}.php?href=${encodeURIComponent(u)}&show_text=true&width=360" allow="encrypted-media; fullscreen" title="Facebook"></iframe></div>`;
   }
-  if(/\.(mp4|webm|mov)$/i.test(u)) return `<div class="card vid"><video src="${esc(u)}" controls playsinline preload="metadata"></video></div>`;
+  if(/\.(mp4|webm|mov)$/i.test(u)) return `<div class="card vid"><video src="${esc(u)}" controls playsinline muted loop preload="metadata"></video></div>`;
   if(/\.(jpe?g|png|webp|gif)$/i.test(u)) return `<div class="card img"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.closest('.card').remove()" data-lb></div>`;
   return "";
 }
@@ -167,6 +167,17 @@ document.addEventListener("click",e=>{
   if(e.target.closest("#lb")&&!lb.onclick) lb.classList.remove("on");
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){lb.classList.remove("on");lb.onclick=null}});
+
+/* Tự chạy video khi lướt tới (tắt tiếng; bấm vào video để bật tiếng), tự dừng khi lướt qua */
+const TT=f=>(t)=>{try{f.contentWindow.postMessage({"x-tiktok-player":true,type:t},"*")}catch(_){}};
+const seen=new Set();
+const frames=[...document.querySelectorAll(".card.tt:not(.ttp) iframe")];
+const start=f=>[0,800,2000,4000].forEach(ms=>setTimeout(()=>{if(seen.has(f)){TT(f)("mute");TT(f)("play")}},ms));
+const io=new IntersectionObserver(es=>es.forEach(en=>{const el=en.target;
+  if(el.tagName==="VIDEO"){en.isIntersecting?el.play().catch(()=>{}):el.pause();return}
+  if(en.isIntersecting){if(!seen.has(el)){seen.add(el);start(el)}}
+  else{seen.delete(el); TT(el)("pause")}}),{threshold:.6});
+frames.forEach(f=>io.observe(f)); document.querySelectorAll(".card.vid video").forEach(v=>io.observe(v));
 </script>
 </body>
 </html>
