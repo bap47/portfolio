@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bắp — Social Media Portfolio</title>
+<meta name="description" content="Portfolio Social Media & Content của Ngô Thị Tuyết Nhung (Bắp): SNDQ, TrueFit Uniform, MK Two Hotel, Gridify, Vietnam Marching Band và các dự án khác.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141414;--muted:#6B6B66;--line:#E4E2DC;--bg:#FFFFFF;--soft:#F6F4EF;--accent:#D2382B;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:20px;text-decoration:none}.logo span{color:var(--accent)}
+.links{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:500}
+.links a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font-weight:600;font-size:14px;text-decoration:none;border:1.5px solid var(--ink);background:transparent;cursor:pointer;font-family:inherit;color:var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}.btn.red{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.light{border-color:#fff;color:#fff}.btn.white{background:#fff;color:var(--ink);border-color:#fff}
+header.hero{padding:88px 0 40px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+h1{font-size:clamp(40px,7vw,84px);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:18px 0 24px;max-width:16ch}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:18px;color:#3c3c38;max-width:56ch}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:28px 0 36px;margin-top:64px}
+.stat b{display:block;font-size:clamp(28px,3.4vw,44px);font-weight:800;letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--muted)}
+section.proj{padding:80px 0;border-bottom:1px solid var(--line)}
+.ph{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end;margin-bottom:36px}
+.tag{display:inline-flex;gap:10px;align-items:center;font-size:13px;color:var(--muted);font-weight:500}
+.tag i{font-style:normal;background:#2346C9;color:#fff;border-radius:999px;padding:2px 10px;font-weight:700}
+h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1;margin:12px 0 8px;font-weight:800}
+.role{font-weight:600}
+.ctx{color:#3c3c38}
+.sub{display:flex;align-items:center;gap:16px;margin:36px 0 16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.sub:after{content:"";flex:1;height:1px;background:var(--line)}
+.stage{border-radius:28px;padding:28px}
+.reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.reel::-webkit-scrollbar{height:6px}.reel::-webkit-scrollbar-thumb{background:rgba(0,0,0,.2);border-radius:9px}
+.card{flex:0 0 auto;scroll-snap-align:start;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.card.tt{width:325px;height:578px}.card.ttp{height:740px}.card.ig{width:340px;height:600px}.card.fb{width:360px;height:600px}
+.card.img{width:auto;max-width:520px;height:440px}.card.img img{height:100%;width:auto;display:block;cursor:zoom-in}
+.card.vid{width:325px;height:578px;background:#000}.card.vid video{width:100%;height:100%;object-fit:cover}
+.card iframe{border:0;width:100%;height:100%;display:block}
+.quote{font-size:clamp(20px,2.4vw,30px);font-weight:600;letter-spacing:-.01em;margin:32px 0 6px;max-width:40ch}
+.quote+small{color:var(--muted);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.kpi{border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.kpi b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.kpi .l{font-weight:600;margin-top:6px}.kpi .n{font-size:13px;color:var(--muted);margin-top:2px}
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;margin-top:18px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.shot{border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--soft);border:0;padding:0;text-align:left;font-family:inherit}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top left;display:block}
+.shot span{display:block;font-size:12px;color:var(--muted);padding:8px 10px}
+.did{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px}
+.did h4{font-size:15px;margin-bottom:12px}
+.did li{list-style:none;padding:12px 0 12px 24px;border-top:1px solid rgba(255,255,255,.14);position:relative;font-size:14px;color:#e8e8e4}
+.did li:before{content:"→";position:absolute;left:0;color:var(--accent)}
+.others{padding:80px 0;border-bottom:1px solid var(--line)}
+.ohead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.ohead h2{font-size:clamp(32px,4vw,48px)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.oc{border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.oc .media{padding:18px;display:flex;gap:12px;overflow-x:auto}
+.oc .media .card.tt{width:260px;height:463px}
+.oc .media .card.img{height:300px;max-width:100%}
+.oc .body{padding:4px 22px 22px}
+.oc .per{font-size:12px;color:var(--muted);font-weight:600}
+.oc h3{font-size:24px;letter-spacing:-.02em;margin:4px 0 0}
+.oc .ty{font-size:13px;font-weight:600;margin-bottom:12px}
+.oc p{font-size:14px;color:#3c3c38;margin-bottom:14px}
+.chips{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.chip{border-radius:12px;padding:10px 12px}
+.chip b{display:block;font-size:20px;font-weight:800;letter-spacing:-.01em}.chip span{font-size:12px}
+.more{margin-top:14px;font-size:13px;font-weight:600;background:none;border:0;text-decoration:underline;cursor:pointer;font-family:inherit;color:var(--ink);padding:0}
+.about{padding:80px 0;display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.about h2{font-size:clamp(32px,4vw,48px)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pills span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500}
+footer{background:var(--ink);color:#fff;padding:80px 0 40px}
+footer h2{font-size:clamp(40px,6vw,76px);max-width:14ch}footer h2 em{font-style:normal;color:#C8BFB0}
+.fine{margin-top:56px;font-size:12px;color:#9d9d97}
+.lb{position:fixed;inset:0;background:rgba(10,10,10,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:88vh;border-radius:10px}
+.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ddd;font-size:13px}
+@media (max-width:900px){.ph,.split,.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.links a:not(.btn){display:none}}
+@media (max-width:480px){.wrap{padding:0 16px}.stage{padding:16px;border-radius:20px}.card.tt,.card.vid{width:280px;height:498px}.card.ig,.card.fb{width:300px}.card.img{height:300px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">Bắp<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a href="#lien-he">Liên hệ</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
+<main id="top"></main>
+<div class="lb" id="lb"><img alt=""><p></p></div>
+<script src="data.js"></script>
+<script>
+const D=window.PORTFOLIO, $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* Nhận diện link và trả về khung nhúng */
+function embed(u){
+  if(!u) return "";
+  let m;
+  if((m=u.match(/tiktok\.com\/.*\/(video|photo)\/(\d+)/))){
+    const src=m[1]==="photo"?`https://www.tiktok.com/embed/v2/${m[2]}`:`https://www.tiktok.com/player/v1/${m[2]}?description=1&music_info=0&rel=0`;
+    return `<div class="card tt${m[1]==="photo"?" ttp":""}"><iframe loading="lazy" src="${src}" allow="fullscreen; encrypted-media" allowfullscreen title="TikTok"></iframe></div>`;}
+  if((m=u.match(/instagram\.com\/(?:[^/]+\/)?(p|reel|tv)\/([\w-]+)/)))
+    return `<div class="card ig"><iframe loading="lazy" src="https://www.instagram.com/${m[1]}/${m[2]}/embed" title="Instagram"></iframe></div>`;
+  if(/facebook\.com|fb\.watch/.test(u)){
+    const vid=/\/videos\/|\/reel\/|watch|fb\.watch/.test(u);
+    const p=vid?"video":"post";
+    return `<div class="card fb"><iframe loading="lazy" src="https://www.facebook.com/plugins/${p}.php?href=${encodeURIComponent(u)}&show_text=true&width=360" allow="encrypted-media; fullscreen" title="Facebook"></iframe></div>`;
+  }
+  if(/\.(mp4|webm|mov)$/i.test(u)) return `<div class="card vid"><video src="${esc(u)}" controls playsinline preload="metadata"></video></div>`;
+  if(/\.(jpe?g|png|webp|gif)$/i.test(u)) return `<div class="card img"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.closest('.card').remove()" data-lb></div>`;
+  return "";
+}
+const shotBtn=s=>`<button class="shot" data-src="${esc(s.src)}" data-label="${esc(s.label)}"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.shot').remove()"><span>${esc(s.label)}</span></button>`;
+
+let h=`<header class="hero wrap"><div class="eyebrow">Portfolio · ${esc(D.fullName)}</div>
+<h1>${esc(D.name)} — <em>Social Media</em> &amp; Content.</h1>
+<p class="lead">Mình xây và vận hành kênh social cho doanh nghiệp B2B, khách sạn, giáo dục và nghệ thuật: từ lên kế hoạch, viết, thiết kế, chụp, dựng video đến đọc số liệu. Hiện làm Social Media full-time tại SNDQ.</p>
+<div class="cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" href="#lien-he">Liên hệ mình</a></div>
+<div class="stats">${D.heroStats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div></header>
+<div id="du-an"></div>`;
+
+D.featured.forEach((p,i)=>{
+  const media=(p.media||[]).map(embed).join("") || (p.shots||[]).map(s=>`<div class="card img"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.card').remove()" data-lb data-label="${esc(s.label)}"></div>`).join("");
+  h+=`<section class="proj"><div class="wrap">
+  <div class="ph"><div><div class="tag"><i style="background:${p.ink}">0${i+1}</i>${esc(p.period)}</div><h2>${esc(p.name)}</h2><div class="role" style="color:${p.ink}">${esc(p.role)}</div></div><p class="ctx">${esc(p.context)}</p></div>
+  <div class="sub">Phần 1 · Nội dung thật</div>
+  <div class="stage" style="background:${p.tint}"><div class="reel">${media}</div></div>
+  ${p.caption?`<p class="quote">“${esc(p.caption)}”</p><small>Caption tiêu biểu · ${esc(p.name)}</small>`:""}
+  <div class="sub">Phần 2 · Số liệu</div>
+  <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b style="color:${p.ink}">${esc(k.value)}</b><div class="l">${esc(k.label)}</div><div class="n">${esc(k.note)}</div></div>`).join("")}</div>
+  <div class="split"><div class="shots">${(p.shots||[]).map(shotBtn).join("")}</div>
+  <div class="did"><h4>Mình đã làm gì để ra kết quả này</h4><ul>${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div>
+  </div></section>`;
+});
+
+h+=`<section class="others"><div class="wrap"><div class="ohead"><h2>Các dự án khác</h2><span class="eyebrow">Nội dung thật & số liệu tóm tắt</span></div><div class="grid">`;
+D.others.forEach((o,i)=>{
+  const media=(o.media||[]).map(embed).join("") || (o.shots||[]).slice(0,1).map(s=>`<div class="card img"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.card').remove()" data-lb data-label="${esc(s.label)}"></div>`).join("");
+  h+=`<article class="oc">${media?`<div class="media" style="background:${o.tint}">${media}</div>`:""}
+  <div class="body"><div class="per" style="margin-top:16px">${esc(o.period)}</div><h3>${esc(o.name)}</h3><div class="ty" style="color:${o.ink}">${esc(o.type)}</div><p>${esc(o.line)}</p>
+  <div class="chips">${o.stats.map(s=>`<div class="chip" style="background:${o.tint}"><b style="color:${o.ink}">${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join("")}</div>
+  ${(o.shots||[]).length?`<button class="more" data-group="${i}">Xem ảnh số liệu gốc (${o.shots.length})</button>`:""}</div></article>`;
+});
+h+=`</div></div></section>
+<section class="wrap about" id="ve-minh"><h2>Về mình</h2><div><p class="lead">${esc(D.about)}</p><div class="pills">${D.skills.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div></section>
+<footer id="lien-he"><div class="wrap"><div class="eyebrow" style="color:#bdb6aa">${esc(D.lookingFor)}</div>
+<h2>Cần người làm social cho thương hiệu của bạn? <em>Nói chuyện nhé.</em></h2>
+<div class="cta"><a class="btn white" href="mailto:${esc(D.email)}">${esc(D.email)}</a><a class="btn light" href="${esc(D.cv)}" target="_blank">Tải CV (PDF)</a>${D.social?`<a class="btn light" href="${esc(D.social)}" target="_blank">Facebook / Zalo</a>`:""}<a class="btn light" href="tel:${esc(D.phone.replace(/\s/g,""))}">${esc(D.phone)}</a></div>
+<p class="fine">© 2026 ${esc(D.name)} · Số liệu lấy từ Meta Business Suite, Instagram, LinkedIn, TikTok (12/2026), đúng khoảng thời gian mình phụ trách từng kênh.</p></div></footer>`;
+$("#top").innerHTML=h; $("#cvTop").href=D.cv;
+
+/* Xem ảnh lớn */
+const lb=$("#lb");
+function open(src,label){lb.querySelector("img").src=src;lb.querySelector("p").textContent=label||"";lb.classList.add("on")}
+document.addEventListener("click",e=>{
+  const s=e.target.closest(".shot"); if(s) return open(s.dataset.src,s.dataset.label);
+  const im=e.target.closest("[data-lb]"); if(im) return open(im.src,im.dataset.label);
+  const m=e.target.closest(".more"); if(m){const g=D.others[m.dataset.group].shots; let k=0; open(g[0].src,g[0].label+(g.length>1?` (1/${g.length} · bấm để xem tiếp)`:""));
+    lb.onclick=ev=>{k++; if(k>=g.length){lb.classList.remove("on");lb.onclick=null;return} ev.stopPropagation(); open(g[k].src,g[k].label+` (${k+1}/${g.length})`)}; return}
+  if(e.target.closest("#lb")&&!lb.onclick) lb.classList.remove("on");
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){lb.classList.remove("on");lb.onclick=null}});
+</script>
+</body>
+</html>
