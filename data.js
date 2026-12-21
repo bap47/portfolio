@@ -26,6 +26,7 @@ window.PORTFOLIO = {
     { value: "5", label: "nền tảng: Facebook, Instagram, TikTok, LinkedIn, Website" }
   ],
 
+  /* Mỗi công việc là 1 section riêng (giống SNDQ): Phần 1 nội dung thật, Phần 2 số liệu. */
   featured: [
     {
       id: "sndq",
@@ -90,91 +91,205 @@ window.PORTFOLIO = {
         "Đi xưởng lấy hàng về chụp ảnh, quay video sản phẩm; kiểm soát chất lượng (QC)",
         "Tự làm website, quản lý tên miền và triển khai qua GitHub"
       ]
-    }
-  ],
-
-  others: [
-    {
-      name: "Vietnam Marching Band", type: "TikTok · 2 series hướng dẫn kỹ thuật", period: "2022 – 02/2026",
-      tint: "#FDECEC", ink: "#B42318",
-      stats: [["1 triệu+", "lượt xem"], ["26.156", "lượt thích"], ["21", "video"], ["6.600+", "follower kênh"]],
-      line: "Xây dựng 2 series Drumline và Color Guard trên TikTok; video cao nhất 208,8K lượt xem.",
-      media: [
-        "https://www.tiktok.com/@vietnammarchingband/video/7321218399969824002",
-        "https://www.tiktok.com/@vietnammarchingband/video/7370564839686688001",
-        "https://www.tiktok.com/@vietnammarchingband/video/7527276674799504647"
-      ],
-      shots: [{ src: "assets/vnmb-tt.jpg", label: "Trang TikTok @vietnammarchingband" }, { src: "assets/vnmb-drum.jpg", label: "Series Drumline – Warm Up (14 video)" }]
     },
     {
-      name: "MK Two Hotel", type: "Fanpage khách sạn · Facebook", period: "11/2024 – nay",
+      id: "mktwo",
+      name: "MK Two Hotel",
+      role: "Fanpage khách sạn · Freelance",
+      period: "11/2024 – nay",
       tint: "#F4EEE3", ink: "#8A5A12",
-      stats: [["206.602", "lượt xem (88% organic)"], ["61.523", "lượt xem Reels"], ["369", "nội dung"], ["3.795", "lượt theo dõi mới"]],
-      line: "Quản lý fanpage và toàn bộ quy trình sản xuất nội dung: thiết kế, chụp ảnh, dựng video.",
+      context: "Khách sạn. Mình quản lý fanpage và toàn bộ quy trình sản xuất nội dung: thiết kế, chụp ảnh, dựng video.",
       media: [
         "https://www.instagram.com/reel/DcD31uKEsuq/",
         "https://www.instagram.com/reel/Dcn_0OfvTA-/"
       ],
-      shots: [{ src: "assets/mktwo-fb.jpg", label: "Facebook · 01/11/2024 – 13/12/2026" }, { src: "assets/mktwo-reels.jpg", label: "Reels" }]
+      caption: "",
+      kpis: [
+        { value: "206.602", label: "lượt xem Facebook", note: "88% organic" },
+        { value: "61.523", label: "lượt xem Reels", note: "" },
+        { value: "369", label: "nội dung", note: "bài, Reels, Story" },
+        { value: "3.795", label: "lượt theo dõi mới", note: "" }
+      ],
+      shots: [
+        { src: "assets/mktwo-fb.jpg", label: "Facebook · 01/11/2024 – 13/12/2026" },
+        { src: "assets/mktwo-reels.jpg", label: "Reels" }
+      ],
+      did: [
+        "Quản lý fanpage khách sạn",
+        "Thiết kế hình ảnh, chụp ảnh và dựng video Reels",
+        "Phụ trách toàn bộ quy trình sản xuất nội dung"
+      ]
     },
     {
-      name: "Gridify (Synx Media)", type: "Facebook · Instagram · TikTok", period: "12/2024 – 12/2025",
+      id: "gridify",
+      name: "Gridify (Synx Media)",
+      role: "Facebook · Instagram · TikTok",
+      period: "12/2024 – 12/2025",
       tint: "#E6F4EE", ink: "#127A52",
-      stats: [["150.000+", "lượt xem FB + IG"], ["×2,1", "nội dung Facebook"], ["28.174", "lượt xem TikTok"], ["49", "nội dung TikTok"]],
-      line: "Chiến lược nội dung cho nền tảng tạo website không cần lập trình, hướng đến doanh nghiệp nhỏ.",
+      context: "Nền tảng tạo website không cần lập trình, hướng đến doanh nghiệp nhỏ. Mình làm chiến lược nội dung cho Facebook, Instagram và TikTok.",
       media: [
         "https://www.tiktok.com/@gridifydotio/photo/7564724144315600148",
         "https://www.tiktok.com/@gridifydotio/video/7533678557235629320",
         "https://www.instagram.com/reel/DMAe7ATp6H4/"
       ],
-      shots: [{ src: "assets/gridify-fb.jpg", label: "Facebook · 01/12/2024 – 31/12/2025" }, { src: "assets/gridify-tt.jpg", label: "TikTok Studio" }, { src: "assets/gridify-ig.jpg", label: "Instagram · thông tin chi tiết bài" }]
+      caption: "",
+      kpis: [
+        { value: "123.314", label: "lượt xem Facebook", note: "145 nội dung" },
+        { value: "×2,1", label: "lượng nội dung Facebook", note: "145 so với 69 kỳ trước" },
+        { value: "30.065", label: "lượt xem Instagram", note: "bài 25.447 + story 4.618" },
+        { value: "28.174", label: "lượt xem TikTok", note: "49 nội dung (36 video + 13 bài ảnh) · 1.140 lượt thích" }
+      ],
+      shots: [
+        { src: "assets/gridify-fb.jpg", label: "Facebook · 01/12/2024 – 31/12/2025" },
+        { src: "assets/gridify-tt.jpg", label: "TikTok Studio" },
+        { src: "assets/gridify-ig.jpg", label: "Instagram · thông tin chi tiết bài" }
+      ],
+      did: [
+        "Xây chiến lược nội dung cho 3 nền tảng: Facebook, Instagram, TikTok",
+        "Tăng gấp đôi lượng nội dung Facebook so với kỳ trước",
+        "Làm cả video và bài ảnh (carousel) trên TikTok"
+      ]
     },
     {
-      name: "Elite Arts Vietnam", type: "TikTok Content Intern", period: "04/2025 – 06/2025",
+      id: "giftet",
+      name: "Giỏ quà Tết",
+      role: "Facebook · chiến dịch Tết 2026",
+      period: "01/2026 – 02/2026",
+      tint: "#FCEFD9", ink: "#A15C00",
+      context: "Chiến dịch bán giỏ quà Tết, hướng đến khách sỉ và doanh nghiệp, kết hợp quảng cáo.",
+      media: [],
+      caption: "",
+      kpis: [
+        { value: "36.444", label: "lượt xem", note: "" },
+        { value: "13.494", label: "người xem", note: "" },
+        { value: "563", label: "lượt nhấp link", note: "" },
+        { value: "21", label: "nội dung", note: "đăng trong mùa Tết 2026" }
+      ],
+      shots: [{ src: "assets/giftet-fb.jpg", label: "Facebook · 01/11/2025 – 31/03/2026" }],
+      did: [
+        "Viết nội dung bán hàng cho mùa Tết, hướng đến khách sỉ và doanh nghiệp",
+        "Kết hợp nội dung với quảng cáo để kéo lượt nhấp link"
+      ]
+    },
+    {
+      id: "vmb",
+      name: "Vietnam Marching Band",
+      role: "TikTok · 2 series hướng dẫn kỹ thuật",
+      period: "2022 – 02/2026",
+      tint: "#FDECEC", ink: "#B42318",
+      context: "Mình xây dựng 2 series Drumline và Color Guard trên TikTok; video cao nhất đạt 208,8K lượt xem.",
+      media: [
+        "https://www.tiktok.com/@vietnammarchingband/video/7321218399969824002",
+        "https://www.tiktok.com/@vietnammarchingband/video/7370564839686688001",
+        "https://www.tiktok.com/@vietnammarchingband/video/7527276674799504647"
+      ],
+      caption: "",
+      kpis: [
+        { value: "1 triệu+", label: "lượt xem", note: "21 video" },
+        { value: "26.156", label: "lượt thích", note: "" },
+        { value: "208,8K", label: "lượt xem video cao nhất", note: "" },
+        { value: "6.600+", label: "follower kênh", note: "" }
+      ],
+      shots: [
+        { src: "assets/vnmb-tt.jpg", label: "Trang TikTok @vietnammarchingband" },
+        { src: "assets/vnmb-drum.jpg", label: "Series Drumline – Warm Up (14 video)" }
+      ],
+      did: [
+        "Xây dựng series hướng dẫn kỹ thuật Drumline",
+        "Xây dựng series hướng dẫn kỹ thuật Color Guard"
+      ]
+    },
+    {
+      id: "elite",
+      name: "Elite Arts Vietnam",
+      role: "TikTok Content Intern",
+      period: "04/2025 – 06/2025",
       tint: "#E8F4F8", ink: "#0E6A85",
-      stats: [["35.825", "lượt xem"], ["1.708", "lượt thích"], ["51", "nội dung / 6 tuần"], ["7", "video trên 1.000 view"]],
-      line: "Xây kênh TikTok mới từ đầu cho trung tâm nghệ thuật.",
+      context: "Trung tâm nghệ thuật. Mình xây kênh TikTok mới từ đầu trong thời gian kiến tập.",
       media: [
         "https://www.tiktok.com/@elite_nghethuattuso0/video/7493156196094971144",
         "https://www.tiktok.com/@elite_nghethuattuso0/video/7492400363576839432",
         "https://www.tiktok.com/@elite_nghethuattuso0/video/7492774102751644936"
       ],
-      shots: [{ src: "assets/elite-tt.jpg", label: "Trang TikTok @elite_nghethuattuso0" }]
+      caption: "",
+      kpis: [
+        { value: "35.825", label: "lượt xem", note: "" },
+        { value: "1.708", label: "lượt thích", note: "255 lượt chia sẻ" },
+        { value: "51", label: "nội dung", note: "trong 6 tuần" },
+        { value: "7", label: "video trên 1.000 view", note: "" }
+      ],
+      shots: [{ src: "assets/elite-tt.jpg", label: "Trang TikTok @elite_nghethuattuso0" }],
+      did: [
+        "Xây kênh TikTok mới từ đầu",
+        "Sản xuất 51 nội dung trong 6 tuần"
+      ]
     },
     {
-      name: "Giỏ quà Tết", type: "Facebook · chiến dịch Tết 2026", period: "01/2026 – 02/2026",
-      tint: "#FCEFD9", ink: "#A15C00",
-      stats: [["36.444", "lượt xem"], ["13.494", "người xem"], ["563", "lượt nhấp link"], ["21", "nội dung"]],
-      line: "Nội dung cho chiến dịch bán giỏ quà Tết, hướng đến khách sỉ và doanh nghiệp, kết hợp quảng cáo.",
-      media: [],
-      shots: [{ src: "assets/giftet-fb.jpg", label: "Facebook · 01/11/2025 – 31/03/2026" }]
-    },
-    {
-      name: "Vietnamese Marching Band", type: "Fanpage Facebook xây từ đầu", period: "03/2025 – 06/2025",
+      id: "vietnamesemb",
+      name: "Vietnamese Marching Band",
+      role: "Fanpage Facebook xây từ đầu",
+      period: "03/2025 – 06/2025",
       tint: "#EEF0FB", ink: "#3B4CB8",
-      stats: [["15.739", "lượt xem (100% organic)"], ["1.355", "tương tác"], ["196", "lượt theo dõi mới"], ["22", "nội dung (15 Reels)"]],
-      line: "Xây dựng bộ nhận diện và fanpage từ con số 0 trong 4 tháng.",
+      context: "Mình xây dựng bộ nhận diện và fanpage từ con số 0 trong 4 tháng.",
       media: [],
-      shots: [{ src: "assets/vmb-fb.jpg", label: "Facebook · 01/03 – 30/06/2025" }]
+      caption: "",
+      kpis: [
+        { value: "15.739", label: "lượt xem", note: "100% organic" },
+        { value: "1.355", label: "tương tác", note: "" },
+        { value: "196", label: "lượt theo dõi mới", note: "" },
+        { value: "22", label: "nội dung", note: "15 Reels" }
+      ],
+      shots: [{ src: "assets/vmb-fb.jpg", label: "Facebook · 01/03 – 30/06/2025" }],
+      did: [
+        "Xây dựng bộ nhận diện hình ảnh",
+        "Xây fanpage từ con số 0, chủ yếu bằng Reels"
+      ]
     },
     {
-      name: "Yournal", type: "Facebook · Instagram", period: "10/2024 – 06/2025",
+      id: "yournal",
+      name: "Yournal",
+      role: "Facebook · Instagram",
+      period: "10/2024 – 06/2025",
       tint: "#F1ECFA", ink: "#6941C6",
-      stats: [["21.000+", "lượt xem organic"], ["1.080", "tương tác Facebook"], ["×10", "lượng nội dung"], ["74", "bài Instagram"]],
-      line: "Xây dựng fanpage từ đầu cho ứng dụng viết nhật ký.",
+      context: "Ứng dụng viết nhật ký. Mình xây dựng fanpage từ đầu.",
       media: [
         "https://www.instagram.com/reel/DCoiOs2y2XH/",
         "https://www.instagram.com/reel/DDZYwvBS_or/"
       ],
-      shots: [{ src: "assets/yournal-fb.jpg", label: "Facebook · 01/10/2024 – 30/06/2025" }]
+      caption: "",
+      kpis: [
+        { value: "21.000+", label: "lượt xem organic", note: "FB 9.021 + IG 12.098" },
+        { value: "1.080", label: "tương tác Facebook", note: "" },
+        { value: "×10", label: "lượng nội dung", note: "" },
+        { value: "74", label: "bài Instagram", note: "" }
+      ],
+      shots: [{ src: "assets/yournal-fb.jpg", label: "Facebook · 01/10/2024 – 30/06/2025" }],
+      did: [
+        "Xây dựng fanpage từ đầu cho ứng dụng",
+        "Tăng lượng nội dung gấp 10 lần"
+      ]
     },
     {
-      name: "ẨN. Performance & Exhibition", type: "Sự kiện văn hóa gây quỹ · Facebook, Instagram", period: "06/2024 – 09/2024",
+      id: "an",
+      name: "ẨN. Performance & Exhibition",
+      role: "Sự kiện văn hóa gây quỹ · Facebook, Instagram",
+      period: "06/2024 – 09/2024",
       tint: "#F3F3F1", ink: "#3D3D3A",
-      stats: [["48.000+", "lượt xem Instagram"], ["1.800+", "follower Facebook"], ["100+", "nội dung / 2 tháng"], ["115 triệu", "đồng gây quỹ"]],
-      line: "Viết đề xuất dự án, xây kênh từ đầu; góp phần thu hút hơn 200 khách tham dự.",
+      context: "Sự kiện văn hóa gây quỹ. Mình viết đề xuất dự án và xây kênh từ đầu.",
       media: [],
-      shots: []
+      caption: "",
+      kpis: [
+        { value: "48.000+", label: "lượt xem Instagram", note: "" },
+        { value: "1.800+", label: "follower Facebook", note: "" },
+        { value: "100+", label: "nội dung", note: "trong 2 tháng" },
+        { value: "115 triệu", label: "đồng gây quỹ", note: "200+ khách tham dự" }
+      ],
+      shots: [],
+      did: [
+        "Viết đề xuất dự án",
+        "Xây kênh Facebook, Instagram từ đầu",
+        "Góp phần thu hút hơn 200 khách tham dự"
+      ]
     }
   ],
 
