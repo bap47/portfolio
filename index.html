@@ -41,6 +41,7 @@ h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1;margin:12p
 .sub{display:flex;align-items:center;gap:16px;margin:36px 0 16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
 .sub:after{content:"";flex:1;height:1px;background:var(--line)}
 .stage{border-radius:28px;padding:28px}
+.row-l{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:rgba(0,0,0,.55);margin:0 0 12px}.reel+.row-l{margin-top:26px}
 .reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
 .reel::-webkit-scrollbar{height:6px}.reel::-webkit-scrollbar-thumb{background:rgba(0,0,0,.2);border-radius:9px}
 .card{flex:0 0 auto;scroll-snap-align:start;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08)}
@@ -137,11 +138,12 @@ let h=`<header class="hero wrap"><div class="eyebrow">Portfolio · ${esc(D.fullN
 <div id="du-an" class="wrap jump"><span class="eyebrow">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.name)}</a>`).join("")}</div>`;
 
 D.featured.forEach((p,i)=>{
-  const media=(p.media||[]).map(embed).join("");
+  const vids=(p.videos||p.media||[]).map(embed).join(""), posts=(p.posts||[]).map(embed).join("");
+  const media=vids||posts?`${vids?`<div class="row-l">Video</div><div class="reel">${vids}</div>`:""}${posts?`<div class="row-l">Bài đăng nổi bật</div><div class="reel">${posts}</div>`:""}`:"";
   h+=`<section class="proj" id="${esc(p.id)}"><div class="wrap">
   <div class="ph"><div><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div><h2>${esc(p.name)}</h2><div class="role" style="color:${p.ink}">${esc(p.role)}</div></div><p class="ctx">${esc(p.context)}</p></div>
   ${media?`<div class="sub">Phần 1 · Nội dung thật</div>
-  <div class="stage" style="background:${p.tint}"><div class="reel">${media}</div></div>`:""}
+  <div class="stage" style="background:${p.tint}">${media}</div>`:""}
   ${p.caption?`<p class="quote">“${esc(p.caption)}”</p><small>Caption tiêu biểu · ${esc(p.name)}</small>`:""}
   <div class="sub">${media?"Phần 2 · ":""}Số liệu</div>
   <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b style="color:${p.ink}">${esc(k.value)}</b><div class="l">${esc(k.label)}</div><div class="n">${esc(k.note)}</div></div>`).join("")}</div>
