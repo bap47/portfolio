@@ -180,7 +180,6 @@ window.PORTFOLIO = {
       context: "Mình xây dựng 2 series Drumline và Color Guard trên TikTok; video cao nhất đạt 208,8K lượt xem.",
       media: [
         "https://www.tiktok.com/@vietnammarchingband/video/7321218399969824002",
-        "https://www.tiktok.com/@vietnammarchingband/video/7370564839686688001",
         "https://www.tiktok.com/@vietnammarchingband/video/7527276674799504647"
       ],
       caption: "",
