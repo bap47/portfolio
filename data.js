@@ -425,7 +425,7 @@ window.PORTFOLIO = {
       name: "ẨN. Performance & Exhibition",
       role: "Sự kiện văn hóa gây quỹ · Facebook, Instagram",
       period: "06/2024 – 09/2024",
-      tint: "#F3F3F1", ink: "#3D3D3A",
+      tint: "#F3EEFC", ink: "#6D28D9",
       context: "Sự kiện văn hóa gây quỹ. Mình viết đề xuất dự án và xây kênh từ đầu.",
       media: [],
       result: "Hơn 48.000 lượt xem Instagram, góp phần gây quỹ 115 triệu đồng với hơn 200 khách tham dự.",
