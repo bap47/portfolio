@@ -69,10 +69,11 @@ h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1;margin:12p
 .jump a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:13px;font-weight:600;text-decoration:none}
 .jump a i{font-style:normal;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px}
 section.proj{scroll-margin-top:64px}
+.pbar{position:sticky;top:76px;z-index:6;display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin:0 0 20px;padding:6px 8px 6px 6px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.06);font-size:14px}.pbar i{font-style:normal;color:#fff;border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px}.pbar nav{display:flex;gap:4px;margin-left:6px;padding-left:10px;border-left:1px solid var(--line)}.pbar nav a{text-decoration:none;padding:4px 10px;border-radius:999px;color:var(--muted);font-weight:600}.pbar nav a:hover{background:var(--soft);color:var(--ink)}.pg{scroll-margin-top:140px}
 .card.igv{width:325px;height:578px;background:#000;position:relative}.card.igv iframe{position:absolute;left:0;top:0;width:326px;height:820px;transform-origin:0 0;transform:translate(-68px,-77px) scale(1.417)}
 @media (max-width:480px){.card.igv{width:280px;height:498px}.card.igv iframe{transform:translate(-59px,-66px) scale(1.22)}}
 .pg{margin-top:64px}.pgh{display:flex;align-items:baseline;gap:16px;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}.pgh span{font-family:"Dancing Script",cursive;font-size:32px;line-height:1}.pgh h3{font-size:clamp(28px,3.2vw,42px);letter-spacing:-.02em}
-.intro{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;border-radius:32px;padding:56px;margin-bottom:12px;min-height:78vh}
+.intro{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;border-radius:32px;padding:56px;margin-bottom:12px}
 .intro h2{font-size:clamp(44px,6.4vw,92px);margin:14px 0 6px}
 .intro .role{font-weight:600;margin-bottom:22px}
 .ip{font-size:clamp(17px,1.6vw,22px);line-height:1.45;color:#2a2622;margin-top:14px;max-width:30ch}.ip b{font-weight:800}
@@ -121,7 +122,7 @@ footer h2{font-size:clamp(40px,6vw,76px);max-width:14ch}footer h2 em{font-style:
 <nav><div class="wrap"><a class="logo" href="#top">Bắp<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
-<script src="data.js?v=20261226-4"></script>
+<script src="data.js?v=20261226-5"></script>
 <script>
 const D=window.PORTFOLIO, $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -159,11 +160,13 @@ let h=`<header class="hero wrap"><div class="eyebrow">Portfolio · ${esc(D.fullN
 <p class="lead">Mình xây và vận hành kênh social cho doanh nghiệp B2B, khách sạn, giáo dục và nghệ thuật: từ lên kế hoạch, viết, thiết kế, chụp, dựng video đến đọc số liệu. Hiện làm Social Media full-time tại SNDQ.</p>
 <div class="cta"><a class="btn red" href="#du-an">Xem dự án</a></div>
 <div class="stats">${D.heroStats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div></header>
+<section class="wrap about" id="ve-minh"><h2>Về mình</h2><div><p class="lead">${esc(D.about)}</p><div class="pills">${D.skills.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div></section>
 <div id="du-an" class="wrap jump"><span class="eyebrow">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.name)}</a>`).join("")}</div>`;
 
 D.featured.forEach((p,i)=>{
   const vids=(p.videos||p.media||[]).map(embed).join("");
   h+=`<section class="proj" id="${esc(p.id)}"><div class="wrap">
+  <div class="pbar"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i><b>${esc(p.name)}</b><nav><a href="#${esc(p.id)}">Giới thiệu</a>${vids?`<a href="#${esc(p.id)}-video">Video</a>`:""}<a href="#${esc(p.id)}-so-lieu">Số liệu</a></nav></div>
   <div class="intro" style="background:${p.tint}">
     <div class="il"><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div>
       <h2 style="color:${p.ink}">${esc(p.name)}</h2><div class="role">${esc(p.role)}</div>
@@ -171,10 +174,10 @@ D.featured.forEach((p,i)=>{
       ${p.result?`<p class="ip"><b>Kết quả:</b> ${esc(p.result)}</p>`:""}</div>
     <div class="ir">${introRight(p)}</div>
   </div>
-  ${vids?`<div class="pg"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video</h3></div>
+  ${vids?`<div class="pg" id="${esc(p.id)}-video"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video · ${esc(p.name)}</h3></div>
   <div class="stage" style="background:${p.tint}"><div class="reel">${vids}</div></div></div>`:""}
   ${p.caption?`<p class="quote">“${esc(p.caption)}”</p><small>Caption tiêu biểu · ${esc(p.name)}</small>`:""}
-  <div class="pg"><div class="pgh"><span style="color:${p.ink}">trang ${vids?3:2}</span><h3>Số liệu</h3></div>
+  <div class="pg" id="${esc(p.id)}-so-lieu"><div class="pgh"><span style="color:${p.ink}">trang ${vids?3:2}</span><h3>Số liệu · ${esc(p.name)}</h3></div>
   <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b style="color:${p.ink}">${esc(k.value)}</b><div class="l">${esc(k.label)}</div><div class="n">${esc(k.note)}</div></div>`).join("")}</div>
   <div class="split"><div class="shots">${(p.shots||[]).map(shotBtn).join("")}</div>
   <div class="did"><h4>Mình đã làm gì để ra kết quả này</h4><ul>${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div></div>
@@ -182,7 +185,7 @@ D.featured.forEach((p,i)=>{
 });
 
 h+=`
-<section class="wrap about" id="ve-minh"><h2>Về mình</h2><div><p class="lead">${esc(D.about)}</p><div class="pills">${D.skills.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div></section>
+
 `;
 $("#top").innerHTML=h; $("#cvTop").href=D.cv;
 
