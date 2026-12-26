@@ -121,7 +121,7 @@ footer h2{font-size:clamp(40px,6vw,76px);max-width:14ch}footer h2 em{font-style:
 <nav><div class="wrap"><a class="logo" href="#top">Bắp<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
-<script src="data.js?v=20261226-3"></script>
+<script src="data.js?v=20261226-4"></script>
 <script>
 const D=window.PORTFOLIO, $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -170,7 +170,6 @@ D.featured.forEach((p,i)=>{
       <p class="ip"><b>Về dự án:</b> ${esc(p.context)}</p>
       ${p.result?`<p class="ip"><b>Kết quả:</b> ${esc(p.result)}</p>`:""}</div>
     <div class="ir">${introRight(p)}</div>
-    <span class="script" style="color:${p.ink}">dự án ${String(i+1).padStart(2,"0")}</span>
   </div>
   ${vids?`<div class="pg"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video</h3></div>
   <div class="stage" style="background:${p.tint}"><div class="reel">${vids}</div></div></div>`:""}
