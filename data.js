@@ -149,7 +149,11 @@ window.PORTFOLIO = {
         "https://www.instagram.com/reel/DTxdXnslGlV/",
         "https://www.instagram.com/reel/DTiEvrAj5OD/",
         "https://www.instagram.com/reel/DR7EpFFjw_d/",
-        "https://www.instagram.com/reel/DSPjwWdj4Tk/"
+        "https://www.instagram.com/reel/DSPjwWdj4Tk/",
+        "https://www.instagram.com/reel/DKrZjNFSthe/",
+        "https://www.instagram.com/reel/DResGMDkU7U/",
+        "https://www.instagram.com/reel/DRR0BEJkRUA/",
+        "https://www.instagram.com/reel/DOgFz7gj2I9/"
       ],
       posts: [
         "https://www.instagram.com/p/DIeBQatSlYX/",
