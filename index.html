@@ -158,13 +158,20 @@ h1.fit{max-width:none;white-space:nowrap}
 .pbox .reel .card{width:100%;height:auto;aspect-ratio:9/16}
 .pbox .reel .card.igv iframe{transform:translate(calc(-68px * var(--k,1)),calc(-77px * var(--k,1))) scale(calc(1.417 * var(--k,1)))}
 @media (max-width:900px){.pbox .reel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Khung dự án tràn toàn màn hình */
+html,body{overflow-x:clip}
+.pbox{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-radius:0;padding:80px max(48px,calc((100vw - 1400px) / 2))}
+section.proj{border-bottom:0;padding:0 0 0}section.proj .pbar{margin:24px 0 20px}
+@media (max-width:900px){.pbox{padding:32px 16px;border-radius:0}}
+/* Thanh tên dự án: bỏ mọi đường kẻ xám */
+.pbar{border:0;box-shadow:0 6px 24px rgba(0,0,0,.08)}.pbar nav{border:0;position:static;background:none;backdrop-filter:none;height:auto}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="#top">Ngô Thị Tuyết Nhung<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
-<script src="data.js?v=20261226-10"></script>
+<script src="data.js?v=20261226-11"></script>
 <script>
 const D=window.PORTFOLIO, $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
