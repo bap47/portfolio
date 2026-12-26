@@ -171,7 +171,7 @@ window.PORTFOLIO = {
       name: "Gridify (Synx Media)",
       role: "Facebook · Instagram · TikTok",
       period: "12/2024 – 12/2025",
-      tint: "#E6F4EE", ink: "#127A52",
+      tint: "#FDEDED", ink: "#E3262F",
       context: "Nền tảng tạo website không cần lập trình, hướng đến doanh nghiệp nhỏ. Mình làm chiến lược nội dung cho Facebook, Instagram và TikTok.",
       videos: [
         "https://www.tiktok.com/@gridifydotio/video/7526173983251909895",
