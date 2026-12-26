@@ -80,7 +80,7 @@ window.PORTFOLIO = {
       name: "TrueFit Uniform",
       role: "Social Media · Freelance",
       period: "10/2025 – nay",
-      tint: "#FBEDE7", ink: "#C2410C",
+      tint: "#FFF1E8", ink: "#F26522",
       context: "Doanh nghiệp sản xuất đồng phục và quà tặng doanh nghiệp. Mình xây hệ thống kênh số từ đầu: Facebook, Instagram, TikTok, bộ nhận diện hình ảnh và website (tự phát triển, quản lý tên miền, triển khai qua GitHub).",
       videos: [
         "https://www.tiktok.com/@truefituniform/video/7688739680833047829",
