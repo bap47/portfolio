@@ -383,12 +383,22 @@ window.PORTFOLIO = {
       name: "Yournal",
       role: "Facebook · Instagram",
       period: "10/2024 – 06/2025",
-      tint: "#F1ECFA", ink: "#6941C6",
+      tint: "#FFF1E6", ink: "#E8590C",
       context: "Ứng dụng viết nhật ký. Mình xây dựng fanpage từ đầu.",
       videos: [
         "https://www.instagram.com/reel/DCeM8MCyGie/",
         "https://www.instagram.com/reel/DCoiOs2y2XH/",
-        "https://www.instagram.com/reel/DDZYwvBS_or/"
+        "https://www.instagram.com/reel/DCCUYATy-tc/",
+        "https://www.instagram.com/reel/DByfkIgS821/",
+        "https://www.instagram.com/reel/DDhFopZyxAx/",
+        "https://www.instagram.com/reel/DC9IJ1uylle/",
+        "https://www.instagram.com/reel/DBqm3HHy1KT/",
+        "https://www.instagram.com/reel/DDZYwvBS_or/",
+        "https://www.instagram.com/reel/DFFoZe0SB1L/",
+        "https://www.instagram.com/reel/DF-P4rsSVFZ/",
+        "https://www.instagram.com/reel/DEXHi53S4GY/",
+        "https://www.instagram.com/reel/DGQdaGbyC_O/",
+        "https://www.instagram.com/reel/DF2sf30y81e/"
       ],
       posts: [
         "https://www.instagram.com/p/DB6Hk2UypoT/",
@@ -396,7 +406,7 @@ window.PORTFOLIO = {
         "https://www.instagram.com/p/DDPDc5xSc9j/"
       ],
       result: "Hơn 21.000 lượt xem organic; lượng nội dung tăng gấp 10 lần.",
-      grid: ["https://www.instagram.com/p/DB6Hk2UypoT/", "https://www.instagram.com/p/DDHb888ycbp/", "https://www.instagram.com/p/DDPDc5xSc9j/", "https://www.instagram.com/p/DB3s0B7STJP/", "https://www.instagram.com/p/DDuBOVpygCT/", "https://www.instagram.com/p/DC1a39ZSzy-/"],
+      grid: ["https://www.instagram.com/p/DB6Hk2UypoT/", "https://www.instagram.com/p/DDHb888ycbp/", "https://www.instagram.com/p/DDPDc5xSc9j/", "https://www.instagram.com/p/DB3s0B7STJP/", "https://www.instagram.com/p/DDuBOVpygCT/", "https://www.instagram.com/p/DC1a39ZSzy-/", "https://www.instagram.com/p/DCjfeBZSaiI/", "https://www.instagram.com/p/DCJp3WIyRSA/", "https://www.instagram.com/p/DBv6XnBShUF/"],
       caption: "",
       kpis: [
         { value: "21.000+", label: "lượt xem organic", note: "FB 9.021 + IG 12.098" },
