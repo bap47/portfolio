@@ -126,7 +126,7 @@ window.PORTFOLIO = {
         "https://www.instagram.com/p/DItZMd1S7k_/"
       ],
       result: "206.602 lượt xem Facebook (88% organic), 61.523 lượt xem Reels và 3.795 người theo dõi mới.",
-      grid: ["https://www.instagram.com/p/DQy6lKwj1pc/", "https://www.instagram.com/p/DSAV5Fzj6lv/", "https://www.instagram.com/p/DSFR_VmAW6-/", "https://www.instagram.com/p/DSMbOrrEcCF/", "https://www.instagram.com/p/DIEEIcny_oI/", "https://www.instagram.com/p/DS7i9Ykj9dk/", "https://www.instagram.com/p/DZSONzBgAnc/"],
+      grid: ["https://www.instagram.com/p/DWjB2vwD4mt/", "https://www.instagram.com/p/DQy6lKwj1pc/", "https://www.instagram.com/p/DSAV5Fzj6lv/", "https://www.instagram.com/p/DSFR_VmAW6-/", "https://www.instagram.com/p/DSMbOrrEcCF/", "https://www.instagram.com/p/DIEEIcny_oI/", "https://www.instagram.com/p/DS7i9Ykj9dk/", "https://www.instagram.com/p/DZSONzBgAnc/", "https://www.instagram.com/p/DacFbiEsA56/"],
       caption: "",
       kpis: [
         { value: "206.602", label: "lượt xem Facebook", note: "88% organic" },
