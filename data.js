@@ -98,8 +98,7 @@ window.PORTFOLIO = {
       ],
       shots: [
         { src: "assets/truefit-fb.jpg", label: "Facebook · 06/10/2025 – 13/12/2026" },
-        { src: "assets/truefit-tt.jpg", label: "TikTok Studio" },
-        { src: "assets/truefit-ig.jpg", label: "Instagram · bài TrueFit x PGI" }
+        { src: "assets/truefit-tt.jpg", label: "TikTok Studio" }
       ],
       did: [
         "Viết content tiếng Việt cho khách hàng doanh nghiệp",
@@ -175,8 +174,7 @@ window.PORTFOLIO = {
       ],
       shots: [
         { src: "assets/gridify-fb.jpg", label: "Facebook · 01/12/2024 – 31/12/2025" },
-        { src: "assets/gridify-tt.jpg", label: "TikTok Studio" },
-        { src: "assets/gridify-ig.jpg", label: "Instagram · thông tin chi tiết bài" }
+        { src: "assets/gridify-tt.jpg", label: "TikTok Studio" }
       ],
       did: [
         "Xây chiến lược nội dung cho 3 nền tảng: Facebook, Instagram, TikTok",
