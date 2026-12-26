@@ -6,7 +6,7 @@
 <title>Bắp — Social Media Portfolio</title>
 <meta name="description" content="Portfolio Social Media & Content của Ngô Thị Tuyết Nhung (Bắp): SNDQ, TrueFit Uniform, MK Two Hotel, Gridify, Vietnam Marching Band và các dự án khác.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#141414;--muted:#6B6B66;--line:#E4E2DC;--bg:#FFFFFF;--soft:#F6F4EF;--accent:#D2382B;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -69,6 +69,19 @@ h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1;margin:12p
 .jump a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:13px;font-weight:600;text-decoration:none}
 .jump a i{font-style:normal;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px}
 section.proj{scroll-margin-top:64px}
+.intro{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;border-radius:32px;padding:56px;margin-bottom:12px;min-height:78vh}
+.intro h2{font-size:clamp(44px,6.4vw,92px);margin:14px 0 6px}
+.intro .role{font-weight:600;margin-bottom:22px}
+.ip{font-size:clamp(17px,1.6vw,22px);line-height:1.45;color:#2a2622;margin-top:14px;max-width:30ch}.ip b{font-weight:800}
+.ir{justify-self:center;width:100%;max-width:520px}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#fff;padding:3px;border:1.5px solid rgba(0,0,0,.75);box-shadow:0 20px 50px rgba(0,0,0,.12)}
+.gt{position:relative;display:block;aspect-ratio:1;overflow:hidden;background:#eee}
+.gt iframe{position:absolute;left:0;top:0;width:326px;height:720px;border:0;pointer-events:none;transform-origin:0 0;transform:scale(var(--s,1)) translateY(-54px)}
+.ivid{display:flex;justify-content:center}
+.ikpi{display:grid;gap:16px}.ikpi div{background:#fff;border-radius:22px;padding:30px}.ikpi b{display:block;font-size:clamp(40px,5vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1}.ikpi span{font-weight:600}
+.script{position:absolute;right:28px;bottom:-26px;font-family:"Dancing Script",cursive;font-size:clamp(44px,5vw,76px);line-height:1;transform:rotate(-8deg);pointer-events:none}
+@media (max-width:900px){.intro{grid-template-columns:1fr;padding:28px;min-height:0;gap:28px}.script{bottom:-20px;right:16px}}
+
 .shots:empty{display:none}.split:has(.shots:empty){grid-template-columns:1fr}
 .others{padding:80px 0;border-bottom:1px solid var(--line)}
 .ohead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
@@ -102,7 +115,7 @@ footer h2{font-size:clamp(40px,6vw,76px);max-width:14ch}footer h2 em{font-style:
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#top">Bắp<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a href="#lien-he">Liên hệ</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
+<nav><div class="wrap"><a class="logo" href="#top">Bắp<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
 <script src="data.js"></script>
@@ -128,12 +141,20 @@ function embed(u){
   if(/\.(jpe?g|png|webp|gif)$/i.test(u)) return `<div class="card img"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.closest('.card').remove()" data-lb></div>`;
   return "";
 }
+const igOf=u=>{const m=String(u).match(/instagram\.com\/(?:[^/]+\/)?(p|reel|tv)\/([\w-]+)/);return m?{t:m[1],c:m[2]}:null};
+function introRight(p){
+  const g=(p.grid||[...(p.posts||[]),...(p.videos||p.media||[])]).map(igOf).filter(Boolean).slice(0,9);
+  if(g.length>=3) return `<div class="feed">${g.slice(0,g.length>=9?9:g.length>=6?6:3).map(x=>`<a class="gt" href="https://www.instagram.com/${x.t}/${x.c}/" target="_blank" rel="noopener" aria-label="Mở bài trên Instagram"><iframe loading="lazy" tabindex="-1" scrolling="no" src="https://www.instagram.com/${x.t}/${x.c}/embed" title="Instagram"></iframe></a>`).join("")}</div>`;
+  const tt=(p.videos||p.media||[]).find(u=>/tiktok\.com/.test(u));
+  if(tt) return `<div class="ivid">${embed(tt)}</div>`;
+  return `<div class="ikpi">${p.kpis.slice(0,2).map(k=>`<div><b style="color:${p.ink}">${esc(k.value)}</b><span>${esc(k.label)}</span></div>`).join("")}</div>`;
+}
 const shotBtn=s=>`<button class="shot" data-src="${esc(s.src)}" data-label="${esc(s.label)}"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.shot').remove()"><span>${esc(s.label)}</span></button>`;
 
 let h=`<header class="hero wrap"><div class="eyebrow">Portfolio · ${esc(D.fullName)}</div>
 <h1>${esc(D.name)} — <em>Social Media</em> &amp; Content.</h1>
 <p class="lead">Mình xây và vận hành kênh social cho doanh nghiệp B2B, khách sạn, giáo dục và nghệ thuật: từ lên kế hoạch, viết, thiết kế, chụp, dựng video đến đọc số liệu. Hiện làm Social Media full-time tại SNDQ.</p>
-<div class="cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" href="#lien-he">Liên hệ mình</a></div>
+<div class="cta"><a class="btn red" href="#du-an">Xem dự án</a></div>
 <div class="stats">${D.heroStats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div></header>
 <div id="du-an" class="wrap jump"><span class="eyebrow">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.name)}</a>`).join("")}</div>`;
 
@@ -141,7 +162,14 @@ D.featured.forEach((p,i)=>{
   const vids=(p.videos||p.media||[]).map(embed).join(""), posts=(p.posts||[]).map(embed).join("");
   const media=vids||posts?`${vids?`<div class="row-l">Video</div><div class="reel">${vids}</div>`:""}${posts?`<div class="row-l">Bài đăng nổi bật</div><div class="reel">${posts}</div>`:""}`:"";
   h+=`<section class="proj" id="${esc(p.id)}"><div class="wrap">
-  <div class="ph"><div><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div><h2>${esc(p.name)}</h2><div class="role" style="color:${p.ink}">${esc(p.role)}</div></div><p class="ctx">${esc(p.context)}</p></div>
+  <div class="intro" style="background:${p.tint}">
+    <div class="il"><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div>
+      <h2 style="color:${p.ink}">${esc(p.name)}</h2><div class="role">${esc(p.role)}</div>
+      <p class="ip"><b>Về dự án:</b> ${esc(p.context)}</p>
+      ${p.result?`<p class="ip"><b>Kết quả:</b> ${esc(p.result)}</p>`:""}</div>
+    <div class="ir">${introRight(p)}</div>
+    <span class="script" style="color:${p.ink}">dự án ${String(i+1).padStart(2,"0")}</span>
+  </div>
   ${media?`<div class="sub">Phần 1 · Nội dung thật</div>
   <div class="stage" style="background:${p.tint}">${media}</div>`:""}
   ${p.caption?`<p class="quote">“${esc(p.caption)}”</p><small>Caption tiêu biểu · ${esc(p.name)}</small>`:""}
@@ -154,10 +182,7 @@ D.featured.forEach((p,i)=>{
 
 h+=`
 <section class="wrap about" id="ve-minh"><h2>Về mình</h2><div><p class="lead">${esc(D.about)}</p><div class="pills">${D.skills.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div></section>
-<footer id="lien-he"><div class="wrap"><div class="eyebrow" style="color:#bdb6aa">${esc(D.lookingFor)}</div>
-<h2>Cần người làm social cho thương hiệu của bạn? <em>Nói chuyện nhé.</em></h2>
-<div class="cta"><a class="btn white" href="mailto:${esc(D.email)}">${esc(D.email)}</a><a class="btn light" href="${esc(D.cv)}" target="_blank">Tải CV (PDF)</a>${D.social?`<a class="btn light" href="${esc(D.social)}" target="_blank">Facebook / Zalo</a>`:""}<a class="btn light" href="tel:${esc(D.phone.replace(/\s/g,""))}">${esc(D.phone)}</a></div>
-<p class="fine">© 2026 ${esc(D.name)} · Số liệu lấy từ Meta Business Suite, Instagram, LinkedIn, TikTok (12/2026), đúng khoảng thời gian mình phụ trách từng kênh.</p></div></footer>`;
+`;
 $("#top").innerHTML=h; $("#cvTop").href=D.cv;
 
 /* Xem ảnh lớn */
@@ -170,6 +195,9 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){lb.classList.remove("on");lb.onclick=null}});
 
+/* Co khung bài Instagram vừa ô lưới */
+const ro=new ResizeObserver(es=>es.forEach(e=>e.target.style.setProperty("--s",e.contentRect.width/326)));
+document.querySelectorAll(".gt").forEach(g=>ro.observe(g));
 /* Tự chạy video (tắt tiếng) khi lướt tới, tự dừng khi lướt qua. Bấm vào video để bật tiếng. */
 const TT=(f,t)=>{try{f.contentWindow.postMessage({"x-tiktok-player":true,type:t},"*")}catch(_){}};
 const auto=f=>{f.dataset.on=1;f.src=f.src.split("?")[0]+"?autoplay=1&muted=1&loop=1&description=1&music_info=0&rel=0"};
