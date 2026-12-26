@@ -115,10 +115,10 @@ window.PORTFOLIO = {
       tint: "#F4EEE3", ink: "#8A5A12",
       context: "Khách sạn. Mình quản lý fanpage và toàn bộ quy trình sản xuất nội dung: thiết kế, chụp ảnh, dựng video.",
       videos: [
-        "https://www.instagram.com/reel/DDPEJ7SynFc/",
-        "https://www.instagram.com/reel/DEzwR8-Pk4F/",
-        "https://www.instagram.com/reel/DDhHHi5Pg-Z/",
-        "https://www.instagram.com/reel/DcD31uKEsuq/"
+        "https://www.instagram.com/reel/DTxdXnslGlV/",
+        "https://www.instagram.com/reel/DTiEvrAj5OD/",
+        "https://www.instagram.com/reel/DR7EpFFjw_d/",
+        "https://www.instagram.com/reel/DSPjwWdj4Tk/"
       ],
       posts: [
         "https://www.instagram.com/p/DIeBQatSlYX/",
@@ -126,7 +126,7 @@ window.PORTFOLIO = {
         "https://www.instagram.com/p/DItZMd1S7k_/"
       ],
       result: "206.602 lượt xem Facebook (88% organic), 61.523 lượt xem Reels và 3.795 người theo dõi mới.",
-      grid: ["https://www.instagram.com/p/DIeBQatSlYX/", "https://www.instagram.com/p/DEhvzAlvbLa/", "https://www.instagram.com/p/DItZMd1S7k_/", "https://www.instagram.com/p/DDbyy2qyFVd/", "https://www.instagram.com/p/DGCvgXeP7AZ/", "https://www.instagram.com/p/DDmaT_Jy7wa/", "https://www.instagram.com/p/DEW7ePWSiHU/", "https://www.instagram.com/p/DDZUsNiPOT1/", "https://www.instagram.com/p/DC9POoFPzuW/"],
+      grid: ["https://www.instagram.com/p/DQy6lKwj1pc/", "https://www.instagram.com/p/DSAV5Fzj6lv/", "https://www.instagram.com/p/DSFR_VmAW6-/", "https://www.instagram.com/p/DSMbOrrEcCF/", "https://www.instagram.com/p/DIEEIcny_oI/", "https://www.instagram.com/p/DS7i9Ykj9dk/", "https://www.instagram.com/p/DZSONzBgAnc/"],
       caption: "",
       kpis: [
         { value: "206.602", label: "lượt xem Facebook", note: "88% organic" },
