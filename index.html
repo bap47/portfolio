@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bắp — Social Media Portfolio</title>
+<title>Ngô Thị Tuyết Nhung — Social Media Portfolio</title>
 <meta name="description" content="Portfolio Social Media & Content của Ngô Thị Tuyết Nhung (Bắp): SNDQ, TrueFit Uniform, MK Two Hotel, Gridify, Vietnam Marching Band và các dự án khác.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -119,10 +119,44 @@ footer h2{font-size:clamp(40px,6vw,76px);max-width:14ch}footer h2 em{font-style:
 .lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ddd;font-size:13px}
 @media (max-width:900px){.ph,.split,.about{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.links a:not(.btn){display:none}}
 @media (max-width:480px){.wrap{padding:0 16px}.stage{padding:16px;border-radius:20px}.card.tt,.card.vid{width:280px;height:498px}.card.ig,.card.fb{width:300px}.card.img{height:300px}}
+/* Hero: tên thật, 1 dòng, to hết khung */
+header.hero{min-height:calc(100vh - 64px);display:flex;flex-direction:column;justify-content:center;padding:56px 24px 40px}
+h1.fit{max-width:none;white-space:nowrap}
+@media (max-width:900px){h1.fit{white-space:normal}header.hero{min-height:0}}
+/* Thanh tên dự án: bỏ đường kẻ dọc */
+.pbar nav{border-left:0;padding-left:0;margin-left:2px}
+/* Danh sách dự án */
+.jump{display:block;padding-top:72px;padding-bottom:24px}
+.jump .jh{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.jump .jh h2{font-size:clamp(36px,5vw,64px);margin:0}.jump .jh span{font-size:13px;color:var(--muted);font-weight:600}
+.jlist{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.jump a.jr{display:grid;grid-template-columns:40px 1fr auto;align-items:baseline;gap:12px;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0;font-size:inherit;font-weight:400;text-decoration:none}
+.jr .n{font-size:13px;font-weight:700}.jr .t{font-family:"Blona",Georgia,serif;font-size:clamp(22px,2.2vw,30px);line-height:1.15;transition:color .2s}.jr .m{font-size:12px;color:var(--muted);white-space:nowrap}.jr:hover .t{color:var(--accent)}
+@media (max-width:900px){.jlist{grid-template-columns:1fr}.jr .m{display:none}}
+/* 1 khung liền cho cả dự án */
+.pbox{border-radius:32px;padding:56px}
+.pbox .intro{background:transparent!important;padding:0;border-radius:0;margin-bottom:0}
+.pbox .stage{background:transparent!important;padding:0}
+.pbox .pg{margin-top:56px;padding-top:40px;border-top:1px solid rgba(0,0,0,.12)}.pbox .pgh{border-bottom:0;padding-bottom:0}
+.pbox .kpi,.pbox .shots{background:#fff;border-color:transparent}.pbox .quote{margin-top:40px}
+@media (max-width:900px){.pbox{padding:24px;border-radius:22px}}
+/* Lưới ảnh: chỉ hiện hình */
+.gt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+/* Trình phát video kiểu TikTok */
+.card.vid{position:relative}.card.vid video{cursor:pointer;display:block}
+.vp{position:absolute;left:0;right:0;bottom:0;padding:48px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff}
+.vp-bar{height:4px;background:rgba(255,255,255,.35);border-radius:2px;cursor:pointer;margin-bottom:10px}.vp-bar i{display:block;height:100%;width:0;background:#FE2C55;border-radius:2px}
+.vp-row{display:flex;align-items:center;gap:14px}.vp button{width:24px;height:24px;border:0;background-color:transparent;background-position:center;background-size:22px;background-repeat:no-repeat;cursor:pointer;padding:0}
+.vp-t{font-size:13px;font-variant-numeric:tabular-nums;flex:1}
+.vp-play{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M7 4.5v15l13-7.5z'/%3E%3C/svg%3E")}.playing .vp-play{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M6 4h4v16H6zM14 4h4v16h-4z'/%3E%3C/svg%3E")}
+.vp-mute{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M4 9h4l5-4v14l-5-4H4z' fill='white'/%3E%3Cpath d='M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12'/%3E%3C/svg%3E")}.muted .vp-mute{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M4 9h4l5-4v14l-5-4H4z' fill='white'/%3E%3Cpath d='M16 9l6 6M22 9l-6 6'/%3E%3C/svg%3E")}
+.vp-fs{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5'/%3E%3C/svg%3E")}
+.vp-big{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border:0;border-radius:50%;background:rgba(0,0,0,.35) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M7 4.5v15l13-7.5z'/%3E%3C/svg%3E") 54% 50%/30px no-repeat;cursor:pointer;transition:opacity .2s}
+.playing .vp-big{opacity:0;pointer-events:none}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#top">Bắp<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
+<nav><div class="wrap"><a class="logo" href="#top">Ngô Thị Tuyết Nhung<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
 <script src="data.js?v=20261226-5"></script>
@@ -144,32 +178,33 @@ function embed(u){
     const p=vid?"video":"post";
     return `<div class="card fb"><iframe loading="lazy" src="https://www.facebook.com/plugins/${p}.php?href=${encodeURIComponent(u)}&show_text=true&width=360" allow="encrypted-media; fullscreen" title="Facebook"></iframe></div>`;
   }
-  if(/\.(mp4|webm|mov)$/i.test(u)) return `<div class="card vid"><video src="${esc(u)}" controls playsinline muted loop preload="metadata"></video></div>`;
+  if(/\.(mp4|webm|mov)$/i.test(u)) return `<div class="card vid"><video src="${esc(u)}" playsinline muted loop preload="metadata"></video></div>`;
   if(/\.(jpe?g|png|webp|gif)$/i.test(u)) return `<div class="card img"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.closest('.card').remove()" data-lb></div>`;
   return "";
 }
 const igOf=u=>{const m=String(u).match(/instagram\.com\/(?:[^/]+\/)?(p|reel|tv)\/([\w-]+)/);return m?{t:m[1],c:m[2]}:null};
 function introRight(p){
   const g=(p.grid||[...(p.posts||[]),...(p.videos||p.media||[])]).map(igOf).filter(Boolean).slice(0,9);
-  if(g.length>=3) return `<div class="feed">${g.slice(0,g.length>=9?9:g.length>=6?6:3).map(x=>`<a class="gt" href="https://www.instagram.com/${x.t}/${x.c}/" target="_blank" rel="noopener" aria-label="Mở bài trên Instagram"><iframe loading="lazy" tabindex="-1" scrolling="no" src="https://www.instagram.com/${x.t}/${x.c}/embed" title="Instagram"></iframe></a>`).join("")}</div>`;
+  if(g.length>=3) return `<div class="feed">${g.slice(0,g.length>=9?9:g.length>=6?6:3).map(x=>`<a class="gt" href="https://www.instagram.com/${x.t}/${x.c}/" target="_blank" rel="noopener" aria-label="Mở bài trên Instagram"><img loading="lazy" src="https://www.instagram.com/${x.t}/${x.c}/media/?size=l" alt="Bài Instagram"></a>`).join("")}</div>`;
   const tt=(p.videos||p.media||[]).find(u=>/tiktok\.com/.test(u));
   if(tt) return `<div class="ivid">${embed(tt)}</div>`;
   return `<div class="ikpi">${p.kpis.slice(0,2).map(k=>`<div><b style="color:${p.ink}">${esc(k.value)}</b><span>${esc(k.label)}</span></div>`).join("")}</div>`;
 }
 const shotBtn=s=>`<button class="shot" data-src="${esc(s.src)}" data-label="${esc(s.label)}"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.shot').remove()"><span>${esc(s.label)}</span></button>`;
 
-let h=`<header class="hero wrap"><div class="eyebrow">Portfolio · ${esc(D.fullName)}</div>
-<h1>${esc(D.name)} — <em>Social Media</em> &amp; Content.</h1>
+let h=`<header class="hero wrap"><div class="eyebrow">Portfolio</div>
+<h1 class="fit">${esc(D.fullName)} — <em>Social Media</em> &amp; Content.</h1>
 <p class="lead">Mình xây và vận hành kênh social cho doanh nghiệp B2B, khách sạn, giáo dục và nghệ thuật: từ lên kế hoạch, viết, thiết kế, chụp, dựng video đến đọc số liệu. Hiện làm Social Media full-time tại SNDQ.</p>
 <div class="cta"><a class="btn red" href="#du-an">Xem dự án</a></div>
 <div class="stats">${D.heroStats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div></header>
 <section class="wrap about" id="ve-minh"><h2>Về mình</h2><div><p class="lead">${esc(D.about)}</p><div class="pills">${D.skills.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div></section>
-<div id="du-an" class="wrap jump"><span class="eyebrow">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.name)}</a>`).join("")}</div>`;
+<div id="du-an" class="wrap jump"><div class="jh"><h2>Dự án</h2><span>${D.featured.length} dự án</span></div><div class="jlist">${D.featured.map((p,i)=>`<a class="jr" href="#${esc(p.id)}"><span class="n" style="color:${p.ink}">${String(i+1).padStart(2,"0")}</span><span class="t">${esc(p.name)}</span><span class="m">${esc(p.period)}</span></a>`).join("")}</div></div>`;
 
 D.featured.forEach((p,i)=>{
   const vids=(p.videos||p.media||[]).map(embed).join("");
   h+=`<section class="proj" id="${esc(p.id)}"><div class="wrap">
   <div class="pbar"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i><b>${esc(p.name)}</b><nav><a href="#${esc(p.id)}">Giới thiệu</a>${vids?`<a href="#${esc(p.id)}-video">Video</a>`:""}<a href="#${esc(p.id)}-so-lieu">Số liệu</a></nav></div>
+  <div class="pbox" style="background:${p.tint}">
   <div class="intro" style="background:${p.tint}">
     <div class="il"><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div>
       <h2 style="color:${p.ink}">${esc(p.name)}</h2><div class="role">${esc(p.role)}</div>
@@ -183,7 +218,7 @@ D.featured.forEach((p,i)=>{
   <div class="pg" id="${esc(p.id)}-so-lieu"><div class="pgh"><span style="color:${p.ink}">trang ${vids?3:2}</span><h3>Số liệu · ${esc(p.name)}</h3></div>
   <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b style="color:${p.ink}">${esc(k.value)}</b><div class="l">${esc(k.label)}</div><div class="n">${esc(k.note)}</div></div>`).join("")}</div>
   <div class="split"><div class="shots">${(p.shots||[]).map(shotBtn).join("")}</div>
-  <div class="did"><h4>Mình đã làm gì để ra kết quả này</h4><ul>${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div></div>
+  <div class="did"><h4>Mình đã làm gì để ra kết quả này</h4><ul>${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div></div></div>
   </div></section>`;
 });
 
@@ -213,6 +248,22 @@ const io=new IntersectionObserver(es=>es.forEach(en=>{const el=en.target;
   if(en.isIntersecting){el.dataset.on?TT(el,"play"):auto(el)} else if(el.dataset.on) TT(el,"pause")}),{threshold:.6});
 document.querySelectorAll(".card.tt:not(.ttp) iframe").forEach(f=>io.observe(f));
 document.querySelectorAll(".card.vid video").forEach(v=>io.observe(v));
+/* Trình phát video kiểu TikTok */
+const fmt=s=>{s=Math.floor(s||0);return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};
+document.querySelectorAll(".card.vid").forEach(c=>{const v=c.querySelector("video");if(!v)return;
+ c.insertAdjacentHTML("beforeend",'<button class="vp-big" aria-label="Phát"></button><div class="vp"><div class="vp-bar"><i></i></div><div class="vp-row"><button class="vp-play" aria-label="Phát / Dừng"></button><button class="vp-mute" aria-label="Bật / tắt tiếng"></button><span class="vp-t">00:00/00:00</span><button class="vp-fs" aria-label="Toàn màn hình"></button></div></div>');
+ const q=s=>c.querySelector(s);
+ const upd=()=>{c.classList.toggle("playing",!v.paused);c.classList.toggle("muted",v.muted);q(".vp-bar i").style.width=(v.duration?v.currentTime/v.duration*100:0)+"%";q(".vp-t").textContent=fmt(v.currentTime)+"/"+fmt(v.duration)};
+ ["play","pause","timeupdate","loadedmetadata","volumechange"].forEach(e=>v.addEventListener(e,upd));
+ const tog=()=>{v.paused?v.play().catch(()=>{}):v.pause()};
+ v.addEventListener("click",tog);q(".vp-big").onclick=tog;q(".vp-play").onclick=tog;
+ q(".vp-mute").onclick=()=>{v.muted=!v.muted};
+ q(".vp-fs").onclick=()=>{if(c.requestFullscreen)c.requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()};
+ q(".vp-bar").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(v.duration)v.currentTime=(e.clientX-r.left)/r.width*v.duration};
+ upd();});
+/* Tiêu đề 1 dòng, co giãn cho vừa hết bề ngang */
+const fitH1=()=>{const e=document.querySelector("h1.fit");if(!e)return;if(innerWidth<=900){e.style.fontSize="";return}e.style.fontSize="100px";const cs=getComputedStyle(e.parentElement);const W=e.parentElement.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);e.style.fontSize=Math.floor(100*W/e.scrollWidth*0.99)+"px"};
+fitH1();if(document.fonts)document.fonts.ready.then(fitH1);addEventListener("resize",fitH1);
 </script>
 </body>
 </html>
