@@ -6,12 +6,14 @@
 <title>Bắp — Social Media Portfolio</title>
 <meta name="description" content="Portfolio Social Media & Content của Ngô Thị Tuyết Nhung (Bắp): SNDQ, TrueFit Uniform, MK Two Hotel, Gridify, Vietnam Marching Band và các dự án khác.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#141414;--muted:#6B6B66;--line:#E4E2DC;--bg:#FFFFFF;--soft:#F6F4EF;--accent:#D2382B;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+@font-face{font-family:"Blona";src:url("fonts/Blona-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Blona";src:url("fonts/Blona-Italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+body{font-family:"Inter",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -69,10 +71,11 @@ h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.03em;line-height:1;margin:12p
 .jump a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:13px;font-weight:600;text-decoration:none}
 .jump a i{font-style:normal;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px}
 section.proj{scroll-margin-top:64px}
+h1,h2,h3{font-family:"Blona",Georgia,serif;font-weight:400;letter-spacing:0}h1 em{font-style:italic}
 .pbar{position:sticky;top:76px;z-index:6;display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin:0 0 20px;padding:6px 8px 6px 6px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.06);font-size:14px}.pbar i{font-style:normal;color:#fff;border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px}.pbar nav{display:flex;gap:4px;margin-left:6px;padding-left:10px;border-left:1px solid var(--line)}.pbar nav a{text-decoration:none;padding:4px 10px;border-radius:999px;color:var(--muted);font-weight:600}.pbar nav a:hover{background:var(--soft);color:var(--ink)}.pg{scroll-margin-top:140px}
 .card.igv{width:325px;height:578px;background:#000;position:relative}.card.igv iframe{position:absolute;left:0;top:0;width:326px;height:820px;transform-origin:0 0;transform:translate(-68px,-77px) scale(1.417)}
 @media (max-width:480px){.card.igv{width:280px;height:498px}.card.igv iframe{transform:translate(-59px,-66px) scale(1.22)}}
-.pg{margin-top:64px}.pgh{display:flex;align-items:baseline;gap:16px;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}.pgh span{font-family:"Dancing Script",cursive;font-size:32px;line-height:1}.pgh h3{font-size:clamp(28px,3.2vw,42px);letter-spacing:-.02em}
+.pg{margin-top:64px}.pgh{display:flex;align-items:baseline;gap:16px;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}.pgh span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;line-height:1}.pgh h3{font-size:clamp(28px,3.2vw,42px);letter-spacing:-.02em}
 .intro{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;border-radius:32px;padding:56px;margin-bottom:12px}
 .intro h2{font-size:clamp(44px,6.4vw,92px);margin:14px 0 6px}
 .intro .role{font-weight:600;margin-bottom:22px}
@@ -83,7 +86,7 @@ section.proj{scroll-margin-top:64px}
 .gt iframe{position:absolute;left:0;top:0;width:326px;height:720px;border:0;pointer-events:none;transform-origin:0 0;transform:scale(var(--s,1)) translateY(-54px)}
 .ivid{display:flex;justify-content:center}
 .ikpi{display:grid;gap:16px}.ikpi div{background:#fff;border-radius:22px;padding:30px}.ikpi b{display:block;font-size:clamp(40px,5vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1}.ikpi span{font-weight:600}
-.script{position:absolute;right:28px;bottom:-26px;font-family:"Dancing Script",cursive;font-size:clamp(44px,5vw,76px);line-height:1;transform:rotate(-8deg);pointer-events:none}
+.script{position:absolute;right:28px;bottom:-26px;font-size:clamp(44px,5vw,76px);line-height:1;transform:rotate(-8deg);pointer-events:none}
 @media (max-width:900px){.intro{grid-template-columns:1fr;padding:28px;min-height:0;gap:28px}.script{bottom:-20px;right:16px}}
 
 .shots:empty{display:none}.split:has(.shots:empty){grid-template-columns:1fr}
