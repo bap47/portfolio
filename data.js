@@ -38,7 +38,16 @@ window.PORTFOLIO = {
       videos: [
         "https://www.instagram.com/reel/DeuNoFepr5c/",
         "https://www.instagram.com/reel/DW9QYjXDcK0/",
-        "https://www.instagram.com/reel/DcJeLIpJHZu/"
+        "https://www.instagram.com/reel/DcJeLIpJHZu/",
+        "https://www.instagram.com/reel/DYztY-VP8hd/",
+        "https://www.instagram.com/reel/DV329E1Fa0n/",
+        "https://www.instagram.com/reel/DdEo-uWJYJN/",
+        "https://www.instagram.com/reel/DZxf3LGp2IA/",
+        "https://www.instagram.com/reel/DWRlgXtJml2/",
+        "https://www.instagram.com/reel/DVgxZJRDf0K/",
+        "https://www.instagram.com/reel/De18AvYp8yZ/",
+        "https://www.instagram.com/reel/DeUdnzbpGBJ/",
+        "https://www.instagram.com/reel/Daf2KIqDPu6/"
       ],
       posts: [
         "https://www.instagram.com/p/DVWeH_bDd73/",
