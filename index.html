@@ -165,13 +165,15 @@ section.proj{border-bottom:0;padding:0 0 0}section.proj .pbar{margin:24px 0 20px
 @media (max-width:900px){.pbox{padding:32px 16px;border-radius:0}}
 /* Thanh tên dự án: bỏ mọi đường kẻ xám */
 .pbar{border:0;box-shadow:0 6px 24px rgba(0,0,0,.08)}.pbar nav{border:0;position:static;background:none;backdrop-filter:none;height:auto}
+/* Thanh tên dự án nằm trong khung màu, các khung nối liền nhau */
+.pbox{padding-top:28px}section.proj .pbar{margin:0 0 44px}section.proj{padding:0}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="#top">Ngô Thị Tuyết Nhung<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
-<script src="data.js?v=20261226-11"></script>
+<script src="data.js?v=20261226-12"></script>
 <script>
 const D=window.PORTFOLIO, $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -215,8 +217,7 @@ let h=`<header class="hero wrap"><div class="eyebrow">Portfolio</div>
 D.featured.forEach((p,i)=>{
   const vids=(p.videos||p.media||[]).map(embed).join("");
   h+=`<section class="proj" id="${esc(p.id)}"><div class="wrap">
-  <div class="pbar"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i><b>${esc(p.name)}</b><nav><a href="#${esc(p.id)}">Giới thiệu</a>${vids?`<a href="#${esc(p.id)}-video">Video</a>`:""}<a href="#${esc(p.id)}-so-lieu">Số liệu</a></nav></div>
-  <div class="pbox" style="background:${p.tint}">
+  <div class="pbox" style="background:${p.tint}"><div class="pbar"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i><b>${esc(p.name)}</b><nav><a href="#${esc(p.id)}">Giới thiệu</a>${vids?`<a href="#${esc(p.id)}-video">Video</a>`:""}<a href="#${esc(p.id)}-so-lieu">Số liệu</a></nav></div>
   <div class="intro" style="background:${p.tint}">
     <div class="il"><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div>
       <h2 style="color:${p.ink}">${esc(p.name)}</h2><div class="role">${esc(p.role)}</div>
