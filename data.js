@@ -76,8 +76,8 @@ window.PORTFOLIO = {
       videos: [
         "https://www.tiktok.com/@truefituniform/video/7688739680833047829",
         "https://www.tiktok.com/@truefituniform/video/7703804113712205077",
-        "https://www.instagram.com/reel/Dd3kbENiMQh/",
-        "https://www.instagram.com/reel/DfPQd0mznvM/"
+        "https://www.tiktok.com/@truefituniform/video/7690906762962062613",
+        "https://www.tiktok.com/@truefituniform/video/7697261501542878485"
       ],
       posts: [
         "https://www.instagram.com/p/DcI_PAODSos/",
@@ -153,9 +153,9 @@ window.PORTFOLIO = {
       context: "Nền tảng tạo website không cần lập trình, hướng đến doanh nghiệp nhỏ. Mình làm chiến lược nội dung cho Facebook, Instagram và TikTok.",
       videos: [
         "https://www.tiktok.com/@gridifydotio/video/7533678557235629320",
-        "https://www.instagram.com/reel/DDrnsNxyqzs/",
-        "https://www.instagram.com/reel/DDe6u9iJ8q6/",
-        "https://www.instagram.com/reel/DMAe7ATp6H4/"
+        "https://www.tiktok.com/@gridifydotio/video/7526173983251909895",
+        "https://www.tiktok.com/@gridifydotio/video/7516298154363407624",
+        "https://www.tiktok.com/@gridifydotio/video/7524325695728667912"
       ],
       posts: [
         "https://www.tiktok.com/@gridifydotio/photo/7564724144315600148",
