@@ -444,6 +444,7 @@ window.PORTFOLIO = {
       context: "Sự kiện văn hóa gây quỹ. Mình viết đề xuất dự án và xây kênh từ đầu.",
       media: [],
       result: "Hơn 48.000 lượt xem Instagram, góp phần gây quỹ 115 triệu đồng với hơn 200 khách tham dự.",
+      grid: ["https://www.instagram.com/p/C-VFFJZvgTE/", "https://www.instagram.com/p/C-P74qUP182/", "https://www.instagram.com/p/C-NVcgwPmQe/", "https://www.instagram.com/p/C9ljTsEPHnv/", "https://www.instagram.com/p/C9NAtwjzPT5/", "https://www.instagram.com/p/C9TikLTzAfL/", "https://www.instagram.com/p/C9Pwb-Kzwrj/", "https://www.instagram.com/p/C9KwWPPPf2P/", "https://www.instagram.com/p/C-Cl3WQvw8O/", "https://www.instagram.com/p/C-FuteJPYh1/"],
       caption: "",
       kpis: [
         { value: "48.000+", label: "lượt xem Instagram", note: "" },
