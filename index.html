@@ -181,13 +181,18 @@ section.proj .pbar{position:static}
 /* Video: hiện 8 clip đầu, bấm Xem thêm để mở hết */
 .reel.clamp>.card:nth-child(n+9){display:none}
 .morev{display:block;margin:24px auto 0;border:1.5px solid var(--ink);background:#fff;border-radius:999px;padding:12px 26px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}.morev:hover{background:var(--ink);color:#fff}
+/* Video: 1 hàng, thấy 5 clip, lướt ngang */
+.pbox .reel{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:calc((100% - 64px) / 5);gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin}
+.pbox .reel>.card{scroll-snap-align:start}
+.pbox .reel.clamp>.card{display:block}.morev{display:none}
+@media (max-width:900px){.pbox .reel{grid-template-columns:none;grid-auto-columns:calc((100% - 16px) / 2)}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="#top">Ngô Thị Tuyết Nhung<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Về mình</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
-<script src="data.js?v=20261226-14"></script>
+<script src="data.js?v=20261226-15"></script>
 <script>
 const D=window.PORTFOLIO, $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -296,8 +301,6 @@ const jbLinks=[...document.querySelectorAll(".jb a")];
 const setOn=id=>jbLinks.forEach(a=>{const on=a.dataset.id===id;a.classList.toggle("on",on);if(on){const bar=a.parentElement;bar.scrollTo({left:a.offsetLeft-bar.clientWidth/2+a.clientWidth/2,behavior:"smooth"})}});
 const pio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setOn(e.target.id)}),{rootMargin:"-45% 0px -50% 0px"});
 document.querySelectorAll("section.proj").forEach(s=>pio.observe(s));
-/* Xem thêm video */
-document.querySelectorAll(".pbox .reel").forEach(r=>{const n=r.children.length;if(n<=8)return;r.classList.add("clamp");const b=document.createElement("button");b.className="morev";b.textContent="Xem thêm "+(n-8)+" video";b.onclick=()=>{r.classList.remove("clamp");b.remove();r.querySelectorAll(".card.tt:not(.ttp) iframe").forEach(f=>io.observe(f))};r.after(b)});
 /* Tiêu đề 1 dòng, co giãn cho vừa hết bề ngang */
 const fitH1=()=>{const e=document.querySelector("h1.fit");if(!e)return;if(innerWidth<=900){e.style.fontSize="";return}e.style.fontSize="100px";const cs=getComputedStyle(e.parentElement);const W=e.parentElement.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);e.style.fontSize=Math.floor(100*W/e.scrollWidth*0.99)+"px"};
 fitH1();if(document.fonts)document.fonts.ready.then(fitH1);addEventListener("resize",fitH1);
