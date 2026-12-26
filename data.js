@@ -181,7 +181,7 @@ window.PORTFOLIO = {
     },
     {
       id: "gridify",
-      name: "Gridify (Synx Media)",
+      name: "Gridify",
       role: "Facebook · Instagram · TikTok",
       period: "12/2024 – 12/2025",
       tint: "#FDEDED", ink: "#E3262F",
@@ -247,28 +247,6 @@ window.PORTFOLIO = {
         "Xây chiến lược nội dung cho 3 nền tảng: Facebook, Instagram, TikTok",
         "Tăng gấp đôi lượng nội dung Facebook so với kỳ trước",
         "Làm cả video và bài ảnh (carousel) trên TikTok"
-      ]
-    },
-    {
-      id: "giftet",
-      name: "Giỏ quà Tết",
-      role: "Facebook · chiến dịch Tết 2026",
-      period: "01/2026 – 02/2026",
-      tint: "#FCEFD9", ink: "#A15C00",
-      context: "Chiến dịch bán giỏ quà Tết, hướng đến khách sỉ và doanh nghiệp, kết hợp quảng cáo.",
-      media: [],
-      result: "36.444 lượt xem và 563 lượt nhấp link trong mùa Tết 2026.",
-      caption: "",
-      kpis: [
-        { value: "36.444", label: "lượt xem", note: "" },
-        { value: "13.494", label: "người xem", note: "" },
-        { value: "563", label: "lượt nhấp link", note: "" },
-        { value: "21", label: "nội dung", note: "đăng trong mùa Tết 2026" }
-      ],
-      shots: [{ src: "assets/giftet-fb.jpg", label: "Facebook · 01/11/2025 – 31/03/2026" }],
-      did: [
-        "Viết nội dung bán hàng cho mùa Tết, hướng đến khách sỉ và doanh nghiệp",
-        "Kết hợp nội dung với quảng cáo để kéo lượt nhấp link"
       ]
     },
     {
@@ -453,6 +431,28 @@ window.PORTFOLIO = {
         "Viết đề xuất dự án",
         "Xây kênh Facebook, Instagram từ đầu",
         "Góp phần thu hút hơn 200 khách tham dự"
+      ]
+    },
+    {
+      id: "giftet",
+      name: "Giỏ quà Tết",
+      role: "Facebook · chiến dịch Tết 2026",
+      period: "01/2026 – 02/2026",
+      tint: "#FBEAEA", ink: "#C8102E",
+      context: "Chiến dịch bán giỏ quà Tết, hướng đến khách sỉ và doanh nghiệp, kết hợp quảng cáo.",
+      media: [],
+      result: "36.444 lượt xem và 563 lượt nhấp link trong mùa Tết 2026.",
+      caption: "",
+      kpis: [
+        { value: "36.444", label: "lượt xem", note: "" },
+        { value: "13.494", label: "người xem", note: "" },
+        { value: "563", label: "lượt nhấp link", note: "" },
+        { value: "21", label: "nội dung", note: "đăng trong mùa Tết 2026" }
+      ],
+      shots: [{ src: "assets/giftet-fb.jpg", label: "Facebook · 01/11/2025 – 31/03/2026" }],
+      did: [
+        "Viết nội dung bán hàng cho mùa Tết, hướng đến khách sỉ và doanh nghiệp",
+        "Kết hợp nội dung với quảng cáo để kéo lượt nhấp link"
       ]
     }
   ],
