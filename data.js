@@ -463,6 +463,36 @@ window.PORTFOLIO = {
       ]
     },
     {
+      id: "pinkhat",
+      name: "Pink Hat Day – Pink Run 2026",
+      role: "Cộng tác viên nội dung · Ngày hội Nón Hồng",
+      period: "10/2026 – 11/2026",
+      tint: "#FDEEF4", ink: "#D6336C",
+      context: "Ngày hội Nón Hồng – Pink Run 2026 của Mạng Lưới Ung Thư Vú Việt Nam (BCNV). Mình làm cộng tác viên nội dung, biên tập và cập nhật hoạt động sự kiện trên TikTok và Facebook.",
+      videos: [
+        "https://www.tiktok.com/@bcnvietnam/video/7703060402191518994",
+        "https://www.tiktok.com/@bcnvietnam/video/7703462957493062930",
+        "https://www.tiktok.com/@bcnvietnam/video/7702684685855608084",
+        "https://www.tiktok.com/@bcnvietnam/video/7702961714811374868",
+        "https://www.tiktok.com/@bcnvietnam/video/7702973217417301256",
+        "https://www.tiktok.com/@bcnvietnam/video/7702661870536215814",
+        "https://www.facebook.com/reel/1672981241198777/"
+      ],
+      result: "6 clip TikTok đạt hơn 15.000 lượt xem chỉ trong 3 ngày sự kiện (31/10 – 02/11/2026); clip cao nhất 4.078 lượt xem.",
+      caption: "",
+      kpis: [
+        { value: "15.287", label: "lượt xem TikTok", note: "6 clip · 31/10 – 02/11/2026" },
+        { value: "4.078", label: "lượt xem clip cao nhất", note: "" },
+        { value: "7", label: "clip đã biên tập", note: "6 TikTok + 1 reel Facebook" },
+        { value: "3 ngày", label: "cập nhật liên tục", note: "trong suốt sự kiện" }
+      ],
+      shots: [],
+      did: [
+        "Nhận source hình và video, xử lý và biên tập thành nội dung đăng tải",
+        "Ghi nhận, quay các hoạt động tại sự kiện, biên tập và cập nhật liên tục"
+      ]
+    },
+    {
       id: "giftet",
       name: "Giỏ quà Tết",
       role: "Facebook · chiến dịch Tết 2026",
