@@ -624,5 +624,5 @@ window.PORTFOLIO = {
   ],
 
   about: "Làm social media và viết content tiếng Việt cho nhiều lĩnh vực, từ B2B (phần mềm, đồng phục doanh nghiệp) tới khách sạn, nghệ thuật và giáo dục. Có thể tự làm trọn một kênh: lên kế hoạch, viết, thiết kế, chụp ảnh, dựng video và đọc số liệu để tối ưu.",
-  skills: ["Chiến lược nội dung", "Copywriting tiếng Việt", "Content B2B", "Quản lý cộng đồng", "Thiết kế", "Chụp ảnh", "Dựng video", "Meta Business Suite", "Figma · Photoshop · Illustrator", "CapCut · Canva · Lightroom", "Làm việc với xưởng & đối tác", "GitHub"]
+  skills: ["Chiến lược nội dung", "Content B2B", "Quản lý cộng đồng", "Thiết kế", "Chụp ảnh", "Dựng video", "Meta Business Suite", "Figma · Photoshop · Illustrator", "CapCut · Canva · Lightroom", "Làm việc với xưởng & đối tác", "GitHub"]
 };
