@@ -355,6 +355,30 @@ window.PORTFOLIO = {
       ]
     },
     {
+      id: "cothuytinhchau",
+      channels: [{net: "Facebook", label: "Cờ Thuỷ Tinh Châu", url: "https://www.facebook.com/CoThuyTinhChau"}],
+      name: "Cờ Thuỷ Tinh Châu",
+      role: "Dựng clip TikTok · Freelance",
+      period: "06/2025 – 08/2025",
+      tint: "#E7F6F4", ink: "#0F766E",
+      context: "Dựng clip ngắn cho Cờ Thuỷ Tinh Châu, chủ yếu từ footage có sẵn.",
+      videos: [
+        "https://www.facebook.com/reel/1794125388123380/",
+        "https://www.facebook.com/reel/1279674980605360/",
+        "https://www.facebook.com/reel/706388015473877/#wide"
+      ],
+      result: "",
+      caption: "",
+      kpis: [
+        { value: "3", label: "clip tiêu biểu", note: "dựng từ footage có sẵn" },
+        { value: "3 tháng", label: "cộng tác", note: "06/2025 – 08/2025" }
+      ],
+      shots: [],
+      did: [
+        "Nhận footage có sẵn, chọn cảnh và dựng thành clip ngắn"
+      ]
+    },
+    {
       id: "vietnamesemb",
       channels: [{net: "Facebook", label: "Vietnamese Marching Band", url: "https://www.facebook.com/vietnamesemarchingband"}],
       name: "Vietnamese Marching Band",
