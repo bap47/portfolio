@@ -479,6 +479,7 @@ window.PORTFOLIO = {
         "https://www.facebook.com/reel/1672981241198777/"
       ],
       result: "6 clip TikTok đạt hơn 15.000 lượt xem chỉ trong 3 ngày sự kiện (31/10 – 02/11/2026); clip cao nhất 4.078 lượt xem.",
+      cover: "assets/pinkrun-team.jpg",
       caption: "",
       kpis: [
         { value: "15.287", label: "lượt xem TikTok", note: "6 clip · 31/10 – 02/11/2026" },
