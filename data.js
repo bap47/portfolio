@@ -287,6 +287,33 @@ window.PORTFOLIO = {
       ]
     },
     {
+      id: "vmbteams",
+      channels: [{net: "Facebook", label: "Phan Chu Trinh", url: "https://www.facebook.com/PhanChuTrinhKidsMarchingBand"}, {net: "Facebook", label: "Tô Vĩnh Diện", url: "https://www.facebook.com/profile.php?id=100079944211792"}, {net: "Facebook", label: "Hiệp Tân", url: "https://www.facebook.com/HiepTanKidsMarchingBand"}, {net: "Facebook", label: "Chánh Hưng", url: "https://www.facebook.com/chanhhungmarchingband"}],
+      name: "Đội thành viên Vietnam Marching Band",
+      role: "Thiết kế logo · Quản lý team social",
+      period: "11/2023 – 11/2025",
+      tint: "#EEF0FB", ink: "#3730A3",
+      context: "Thiết kế logo nhận diện cho 4 đội Marching Band thành viên của Vietnam Marching Band, đồng thời quản lý các bạn phụ trách team làm social cho từng đội.",
+      videos: [],
+      result: "",
+      cover: "assets/team-logos.jpg",
+      caption: "",
+      kpis: [
+        { value: "4", label: "đội thành viên", note: "Phan Chu Trinh · Tô Vĩnh Diện · Hiệp Tân · Chánh Hưng" },
+        { value: "4", label: "bộ logo nhận diện", note: "11/2023 – 11/2025" }
+      ],
+      shots: [
+        { src: "assets/team-pct-logo.jpg", label: "Phan Chu Trinh Kids Marching Band · T11/2023" },
+        { src: "assets/team-tvd-logo.jpg", label: "Tô Vĩnh Diện Kids Marching Band · T10/2024" },
+        { src: "assets/team-hieptan-logo.jpg", label: "Hiệp Tân Kids Marching Band · T9/2025" },
+        { src: "assets/team-ch-logo.jpg", label: "Chánh Hưng Marching Band · T11/2025" }
+      ],
+      did: [
+        "Thiết kế logo nhận diện cho từng đội",
+        "Quản lý các bạn phụ trách team làm social của các đội"
+      ]
+    },
+    {
       id: "elite",
       channels: [{net: "TikTok", label: "@elite_nghethuattuso0", url: "https://www.tiktok.com/@elite_nghethuattuso0"}],
       name: "Elite Arts Vietnam",
