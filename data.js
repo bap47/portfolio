@@ -507,6 +507,33 @@ window.PORTFOLIO = {
       ]
     },
     {
+      id: "bosch",
+      channels: [{net: "TikTok", label: "@boschvietnam", url: "https://www.tiktok.com/@boschvietnam"}],
+      name: "Bosch × Chú Thỏ Da LAB",
+      role: "Quay & dựng clip ngắn · Freelance",
+      period: "10/2026",
+      tint: "#EAF4FB", ink: "#007BC0",
+      context: "Dự án clip ngắn cho Bosch Việt Nam, hợp tác cùng Chú Thỏ Da LAB. Quay và dựng 5 clip ngắn, đăng trên Facebook, Instagram, TikTok và Threads.",
+      videos: [
+        "https://www.tiktok.com/@boschvietnam/video/7712421830534925588",
+        "https://www.tiktok.com/@boschvietnam/video/7711303087721303314",
+        "https://www.tiktok.com/@boschvietnam/video/7711300331501604104",
+        "https://www.tiktok.com/@boschvietnam/video/7709861296832908565",
+        "https://www.tiktok.com/@boschvietnam/video/7710108589049810182"
+      ],
+      result: "5 clip ngắn hoàn chỉnh, đăng đồng thời trên 4 nền tảng của Bosch Việt Nam.",
+      caption: "",
+      kpis: [
+        { value: "5", label: "clip ngắn", note: "quay và dựng trọn gói" },
+        { value: "4", label: "nền tảng đăng tải", note: "Facebook · Instagram · TikTok · Threads" }
+      ],
+      shots: [],
+      did: [
+        "Quay toàn bộ cảnh quay cho 5 clip ngắn",
+        "Dựng và hoàn thiện clip theo định dạng dọc cho mạng xã hội"
+      ]
+    },
+    {
       id: "giftet",
       channels: [{net: "Facebook", label: "Giỏ Quà Tết", url: "https://www.facebook.com/quatetgiasinam2027"}],
       name: "Giỏ quà Tết",
