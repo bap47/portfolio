@@ -229,6 +229,7 @@ window.PORTFOLIO = {
       ],
       result: "Lượng nội dung Facebook tăng gấp 2,1 lần; hơn 150.000 lượt xem Facebook + Instagram và 28.174 lượt xem TikTok.",
       grid: ["https://www.instagram.com/p/DDuM83KB_4Y/", "https://www.instagram.com/p/DDmT6i-Jgcg/", "https://www.instagram.com/p/DD9xbHjyPt1/", "https://www.instagram.com/p/DFFoPaVyzqE/", "https://www.instagram.com/p/DECyyqDyr9T/", "https://www.instagram.com/p/DDzPoj3ytJc/"],
+      square: true,
       caption: "",
       kpis: [
         { value: "123.314", label: "lượt xem Facebook", note: "145 nội dung" },
@@ -273,7 +274,7 @@ window.PORTFOLIO = {
       ],
       shots: [
         { src: "assets/vnmb-drum.jpg?v=2", label: "Series Drumline – Warm Up (14 video)" },
-        { src: "assets/vnmb-colorguard.jpg", label: "Series Color Guard – Basic Technique (7 video)" }
+        { src: "assets/vnmb-colorguard2.jpg", label: "Series Color Guard – Basic Technique (7 video)" }
       ],
       did: [
         "Xây dựng series hướng dẫn kỹ thuật Drumline",
@@ -513,7 +514,7 @@ window.PORTFOLIO = {
         "https://www.facebook.com/reel/1896273310983938/"
       ],
       result: "36.444 lượt xem và 563 lượt nhấp link trong mùa Tết 2026.",
-      grid: ["assets/giftet-1.jpg", "assets/giftet-2.jpg", "assets/giftet-3.jpg", "assets/giftet-4.jpg", "assets/giftet-5.jpg", "assets/giftet-6.jpg", "assets/giftet-7.jpg", "assets/giftet-8.jpg", "assets/giftet-9.jpg"],
+      grid: ["assets/giftet-a1.jpg", "assets/giftet-a2.jpg", "assets/giftet-a3.jpg", "assets/giftet-a4.jpg", "assets/giftet-a5.jpg", "assets/giftet-a6.jpg", "assets/giftet-a7.jpg", "assets/giftet-a8.jpg", "assets/giftet-a9.jpg"],
       square: true,
       caption: "",
       kpis: [
