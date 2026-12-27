@@ -272,8 +272,8 @@ window.PORTFOLIO = {
         { value: "6.600+", label: "follower kênh", note: "" }
       ],
       shots: [
-        { src: "assets/vnmb-tt.jpg", label: "Trang TikTok @vietnammarchingband" },
-        { src: "assets/vnmb-drum.jpg", label: "Series Drumline – Warm Up (14 video)" }
+        { src: "assets/vnmb-drum.jpg?v=2", label: "Series Drumline – Warm Up (14 video)" },
+        { src: "assets/vnmb-colorguard.jpg", label: "Series Color Guard – Basic Technique (7 video)" }
       ],
       did: [
         "Xây dựng series hướng dẫn kỹ thuật Drumline",
