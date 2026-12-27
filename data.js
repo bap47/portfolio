@@ -545,10 +545,13 @@ window.PORTFOLIO = {
         "https://www.tiktok.com/@boschvietnam/video/7709861296832908565",
         "https://www.tiktok.com/@boschvietnam/video/7710108589049810182"
       ],
-      result: "5 clip ngắn hoàn chỉnh, đăng đồng thời trên 4 nền tảng của Bosch Việt Nam.",
+      result: "5 clip đạt tổng hơn 1,45 triệu lượt xem trên TikTok Bosch Việt Nam; clip cao nhất 339.000 lượt xem.",
+      cover: "assets/bosch-cover.jpg",
       caption: "",
       kpis: [
-        { value: "5", label: "clip ngắn", note: "quay và dựng trọn gói" },
+        { value: "1.451.100", label: "lượt xem TikTok", note: "5 clip · đăng 19/11 – 26/11/2026" },
+        { value: "339.000", label: "lượt xem clip cao nhất", note: "clip máy khoan GSB 183-LI" },
+        { value: "4.289", label: "lượt thích", note: "364 bình luận · 139 chia sẻ" },
         { value: "4", label: "nền tảng đăng tải", note: "Facebook · Instagram · TikTok · Threads" }
       ],
       shots: [],
