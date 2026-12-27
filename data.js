@@ -433,7 +433,19 @@ window.PORTFOLIO = {
       period: "06/2024 – 09/2024",
       tint: "#F3EEFC", ink: "#6D28D9",
       context: "Sự kiện văn hóa gây quỹ. Mình viết đề xuất dự án và xây kênh từ đầu.",
-      media: [],
+      videos: [
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7384107201201310993",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7390645373980658945",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7389907063645801744",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7398864332378901776",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7392621951216340240",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7398543818657778961#wide",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7398540722493738261#wide",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7389064412855864593",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7390083691264937232",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7389636816879635729",
+        "https://www.tiktok.com/@tohekechuyennuocnam/video/7383650535464832257"
+      ],
       result: "Hơn 48.000 lượt xem Instagram, góp phần gây quỹ 115 triệu đồng với hơn 200 khách tham dự.",
       grid: ["https://www.instagram.com/p/C-VFFJZvgTE/", "https://www.instagram.com/p/C-P74qUP182/", "https://www.instagram.com/p/C-NVcgwPmQe/", "https://www.instagram.com/p/C9ljTsEPHnv/", "https://www.instagram.com/p/C9NAtwjzPT5/", "https://www.instagram.com/p/C9TikLTzAfL/", "https://www.instagram.com/p/C9Pwb-Kzwrj/", "https://www.instagram.com/p/C9KwWPPPf2P/", "https://www.instagram.com/p/C-Cl3WQvw8O/", "https://www.instagram.com/p/C-FuteJPYh1/"],
       caption: "",
@@ -457,7 +469,16 @@ window.PORTFOLIO = {
       period: "01/2026 – 02/2026",
       tint: "#FBEAEA", ink: "#C8102E",
       context: "Chiến dịch bán giỏ quà Tết, hướng đến khách sỉ và doanh nghiệp, kết hợp quảng cáo.",
-      media: [],
+      videos: [
+        "https://www.facebook.com/reel/1208985184659617/",
+        "https://www.facebook.com/reel/793030570472322/",
+        "https://www.facebook.com/reel/2163386494397713/",
+        "https://www.facebook.com/reel/916533400745797/",
+        "https://www.facebook.com/reel/1415788813258206/",
+        "https://www.facebook.com/reel/1219895573586471/",
+        "https://www.facebook.com/reel/1448333746879349/",
+        "https://www.facebook.com/reel/1896273310983938/"
+      ],
       result: "36.444 lượt xem và 563 lượt nhấp link trong mùa Tết 2026.",
       caption: "",
       kpis: [
