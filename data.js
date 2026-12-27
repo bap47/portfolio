@@ -30,6 +30,7 @@ window.PORTFOLIO = {
   featured: [
     {
       id: "sndq",
+      channels: [{net: "Instagram", label: "@sndq_app", url: "https://www.instagram.com/sndq_app/"}],
       name: "SNDQ",
       role: "Social Media (full-time)",
       period: "03/2026 – nay",
@@ -77,6 +78,7 @@ window.PORTFOLIO = {
     },
     {
       id: "truefit",
+      channels: [{net: "TikTok", label: "@truefituniform", url: "https://www.tiktok.com/@truefituniform"}, {net: "Instagram", label: "@truefituniform", url: "https://www.instagram.com/truefituniform/"}],
       name: "TrueFit Uniform",
       role: "Social Media · Freelance",
       period: "10/2025 – nay",
@@ -140,6 +142,7 @@ window.PORTFOLIO = {
     },
     {
       id: "mktwo",
+      channels: [{net: "Instagram", label: "@hotelmktwo", url: "https://www.instagram.com/hotelmktwo/"}],
       name: "MK Two Hotel",
       role: "Fanpage khách sạn · Freelance",
       period: "11/2024 – nay",
@@ -181,6 +184,7 @@ window.PORTFOLIO = {
     },
     {
       id: "gridify",
+      channels: [{net: "TikTok", label: "@gridifydotio", url: "https://www.tiktok.com/@gridifydotio"}, {net: "Instagram", label: "@gridifydotio", url: "https://www.instagram.com/gridifydotio/"}],
       name: "Gridify",
       role: "Facebook · Instagram · TikTok",
       period: "12/2024 – 12/2025",
@@ -228,7 +232,7 @@ window.PORTFOLIO = {
         "https://www.instagram.com/p/DD9xbHjyPt1/"
       ],
       result: "Lượng nội dung Facebook tăng gấp 2,1 lần; hơn 150.000 lượt xem Facebook + Instagram và 28.174 lượt xem TikTok.",
-      grid: ["https://www.instagram.com/p/DDuM83KB_4Y/", "https://www.instagram.com/p/DDmT6i-Jgcg/", "https://www.instagram.com/p/DD9xbHjyPt1/", "https://www.instagram.com/p/DFFoPaVyzqE/", "https://www.instagram.com/p/DECyyqDyr9T/", "https://www.instagram.com/p/DDzPoj3ytJc/"],
+      grid: ["https://www.instagram.com/p/DDuM83KB_4Y/", "https://www.instagram.com/p/DDmT6i-Jgcg/", "https://www.instagram.com/p/DD9xbHjyPt1/", "https://www.instagram.com/p/DFFoPaVyzqE/", "https://www.instagram.com/p/DECyyqDyr9T/", "https://www.instagram.com/p/DDzPoj3ytJc/", "https://www.instagram.com/p/DFDOdZAS2AK/", "https://www.instagram.com/p/DE-eoXDyKAR/", "https://www.instagram.com/p/DE49DSSyMaC/"],
       square: true,
       caption: "",
       kpis: [
@@ -249,6 +253,7 @@ window.PORTFOLIO = {
     },
     {
       id: "vmb",
+      channels: [{net: "TikTok", label: "@vietnammarchingband", url: "https://www.tiktok.com/@vietnammarchingband"}],
       name: "Vietnam Marching Band",
       role: "TikTok · 2 series hướng dẫn kỹ thuật",
       period: "2022 – 02/2026",
@@ -283,6 +288,7 @@ window.PORTFOLIO = {
     },
     {
       id: "elite",
+      channels: [{net: "TikTok", label: "@elite_nghethuattuso0", url: "https://www.tiktok.com/@elite_nghethuattuso0"}],
       name: "Elite Arts Vietnam",
       role: "TikTok Content Intern",
       period: "04/2025 – 06/2025",
@@ -350,6 +356,7 @@ window.PORTFOLIO = {
     },
     {
       id: "vietnamesemb",
+      channels: [{net: "Facebook", label: "Vietnamese Marching Band", url: "https://www.facebook.com/vietnamesemarchingband"}],
       name: "Vietnamese Marching Band",
       role: "Fanpage Facebook xây từ đầu",
       period: "03/2025 – 06/2025",
@@ -372,7 +379,7 @@ window.PORTFOLIO = {
         "https://www.facebook.com/reel/1546622922672113/"
       ],
       result: "15.739 lượt xem (100% organic) và 196 người theo dõi mới sau 4 tháng.",
-      grid: ["assets/vnmb-fb-1.jpg", "assets/vnmb-fb-2.jpg", "assets/vnmb-fb-3.jpg", "assets/vnmb-fb-4.jpg", "assets/vnmb-fb-5.jpg", "assets/vnmb-fb-6.jpg", "assets/vnmb-fb-7.jpg", "assets/vnmb-fb-8.jpg", "assets/vnmb-fb-9.jpg"],
+      grid: ["assets/vnmb-p1.jpg", "assets/vnmb-p2.jpg", "assets/vnmb-p3.jpg", "assets/vnmb-p4.jpg", "assets/vnmb-p5.jpg", "assets/vnmb-p6.jpg", "assets/vnmb-p7.jpg", "assets/vnmb-p8.jpg", "assets/vnmb-p9.jpg"],
       square: true,
       caption: "",
       kpis: [
@@ -389,6 +396,7 @@ window.PORTFOLIO = {
     },
     {
       id: "yournal",
+      channels: [{net: "Instagram", label: "@yournal_hello", url: "https://www.instagram.com/yournal_hello/"}],
       name: "Yournal",
       role: "Facebook · Instagram",
       period: "10/2024 – 06/2025",
@@ -431,6 +439,7 @@ window.PORTFOLIO = {
     },
     {
       id: "an",
+      channels: [{net: "TikTok", label: "@tohekechuyennuocnam", url: "https://www.tiktok.com/@tohekechuyennuocnam"}, {net: "Instagram", label: "@tohekechuyennuocnam", url: "https://www.instagram.com/tohekechuyennuocnam/"}],
       name: "ẨN. Performance & Exhibition",
       role: "Sự kiện văn hóa gây quỹ · Facebook, Instagram",
       period: "06/2024 – 09/2024",
@@ -467,6 +476,7 @@ window.PORTFOLIO = {
     },
     {
       id: "pinkhat",
+      channels: [{net: "TikTok", label: "@bcnvietnam", url: "https://www.tiktok.com/@bcnvietnam"}, {net: "Facebook", label: "BCN Việt Nam", url: "https://www.facebook.com/bcnvietnam"}],
       name: "Pink Hat Day – Pink Run 2026",
       role: "Cộng tác viên nội dung · Ngày hội Nón Hồng",
       period: "10/2026 – 11/2026",
@@ -498,6 +508,7 @@ window.PORTFOLIO = {
     },
     {
       id: "giftet",
+      channels: [{net: "Facebook", label: "Giỏ Quà Tết", url: "https://www.facebook.com/quatetgiasinam2027"}],
       name: "Giỏ quà Tết",
       role: "Facebook · chiến dịch Tết 2026",
       period: "01/2026 – 02/2026",
@@ -506,12 +517,12 @@ window.PORTFOLIO = {
       videos: [
         "https://www.facebook.com/reel/1208985184659617/",
         "https://www.facebook.com/reel/793030570472322/",
-        "https://www.facebook.com/reel/2163386494397713/",
-        "https://www.facebook.com/reel/916533400745797/",
         "https://www.facebook.com/reel/1415788813258206/",
         "https://www.facebook.com/reel/1219895573586471/",
         "https://www.facebook.com/reel/1448333746879349/",
-        "https://www.facebook.com/reel/1896273310983938/"
+        "https://www.facebook.com/reel/1896273310983938/",
+        "https://www.facebook.com/reel/2163386494397713/",
+        "https://www.facebook.com/reel/916533400745797/"
       ],
       result: "36.444 lượt xem và 563 lượt nhấp link trong mùa Tết 2026.",
       grid: ["assets/giftet-a1.jpg", "assets/giftet-a2.jpg", "assets/giftet-a3.jpg", "assets/giftet-a4.jpg", "assets/giftet-a5.jpg", "assets/giftet-a6.jpg", "assets/giftet-a7.jpg", "assets/giftet-a8.jpg", "assets/giftet-a9.jpg"],
