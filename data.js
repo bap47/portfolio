@@ -21,7 +21,7 @@ window.PORTFOLIO = {
 
   heroStats: [
     { value: "10", label: "thương hiệu & dự án đã phụ trách" },
-    { value: "1,7 triệu+", label: "lượt xem trên các kênh mình làm" },
+    { value: "1,7 triệu+", label: "lượt xem trên các kênh đã phụ trách" },
     { value: "1.900+", label: "nội dung đã sản xuất (bài, Reels, Story, video)" },
     { value: "5", label: "nền tảng: Facebook, Instagram, TikTok, LinkedIn, Website" }
   ],
@@ -34,7 +34,7 @@ window.PORTFOLIO = {
       role: "Social Media (full-time)",
       period: "03/2026 – nay",
       tint: "#E9EEFB", ink: "#2346C9",
-      context: "Nền tảng phần mềm quản lý tòa nhà cho khách hàng B2B tại Bỉ. Mình xây dựng và triển khai nội dung LinkedIn, Facebook và Instagram.",
+      context: "Nền tảng phần mềm quản lý tòa nhà cho khách hàng B2B tại Bỉ. Xây dựng và triển khai nội dung LinkedIn, Facebook và Instagram.",
       videos: [
         "https://www.instagram.com/reel/DeuNoFepr5c/",
         "https://www.instagram.com/reel/DW9QYjXDcK0/",
@@ -81,7 +81,7 @@ window.PORTFOLIO = {
       role: "Social Media · Freelance",
       period: "10/2025 – nay",
       tint: "#FFF1E8", ink: "#F26522",
-      context: "Doanh nghiệp sản xuất đồng phục và quà tặng doanh nghiệp. Mình xây hệ thống kênh số từ đầu: Facebook, Instagram, TikTok, bộ nhận diện hình ảnh và website (tự phát triển, quản lý tên miền, triển khai qua GitHub).",
+      context: "Doanh nghiệp sản xuất đồng phục và quà tặng doanh nghiệp. Xây hệ thống kênh số từ đầu: Facebook, Instagram, TikTok, bộ nhận diện hình ảnh và website (tự phát triển, quản lý tên miền, triển khai qua GitHub).",
       videos: [
         "https://www.tiktok.com/@truefituniform/video/7688739680833047829",
         "https://www.tiktok.com/@truefituniform/video/7689066958939032853",
@@ -144,7 +144,7 @@ window.PORTFOLIO = {
       role: "Fanpage khách sạn · Freelance",
       period: "11/2024 – nay",
       tint: "#F4EEE3", ink: "#8A5A12",
-      context: "Khách sạn. Mình quản lý fanpage và toàn bộ quy trình sản xuất nội dung: thiết kế, chụp ảnh, dựng video.",
+      context: "Khách sạn. Quản lý fanpage và toàn bộ quy trình sản xuất nội dung: thiết kế, chụp ảnh, dựng video.",
       videos: [
         "https://www.instagram.com/reel/DTxdXnslGlV/",
         "https://www.instagram.com/reel/DTiEvrAj5OD/",
@@ -185,7 +185,7 @@ window.PORTFOLIO = {
       role: "Facebook · Instagram · TikTok",
       period: "12/2024 – 12/2025",
       tint: "#FDEDED", ink: "#E3262F",
-      context: "Nền tảng tạo website không cần lập trình, hướng đến doanh nghiệp nhỏ. Mình làm chiến lược nội dung cho Facebook, Instagram và TikTok.",
+      context: "Nền tảng tạo website không cần lập trình, hướng đến doanh nghiệp nhỏ. Xây dựng chiến lược nội dung cho Facebook, Instagram và TikTok.",
       videos: [
         "https://www.tiktok.com/@gridifydotio/video/7526173983251909895",
         "https://www.tiktok.com/@gridifydotio/video/7524325695728667912",
@@ -252,7 +252,7 @@ window.PORTFOLIO = {
       role: "TikTok · 2 series hướng dẫn kỹ thuật",
       period: "2022 – 02/2026",
       tint: "#FDECEC", ink: "#B42318",
-      context: "Mình xây dựng 2 series Drumline và Color Guard trên TikTok; video cao nhất đạt 208,8K lượt xem.",
+      context: "Xây dựng 2 series Drumline và Color Guard trên TikTok; video cao nhất đạt 208,8K lượt xem.",
       media: [
         "https://www.tiktok.com/@vietnammarchingband/video/7350314463637097729",
         "https://www.tiktok.com/@vietnammarchingband/video/7344571352185179399",
@@ -286,7 +286,7 @@ window.PORTFOLIO = {
       role: "TikTok Content Intern",
       period: "04/2025 – 06/2025",
       tint: "#E8F4F8", ink: "#0E6A85",
-      context: "Trung tâm nghệ thuật. Mình xây kênh TikTok mới từ đầu trong thời gian kiến tập.",
+      context: "Trung tâm nghệ thuật. Xây kênh TikTok mới từ đầu trong thời gian kiến tập.",
       media: [
         "https://www.tiktok.com/@elite_nghethuattuso0/video/7504993513071725842",
         "https://www.tiktok.com/@elite_nghethuattuso0/video/7493020326775868679",
@@ -353,7 +353,7 @@ window.PORTFOLIO = {
       role: "Fanpage Facebook xây từ đầu",
       period: "03/2025 – 06/2025",
       tint: "#EAF6EE", ink: "#1E8E4E",
-      context: "Mình xây dựng bộ nhận diện và fanpage từ con số 0 trong 4 tháng.",
+      context: "Xây dựng bộ nhận diện và fanpage từ con số 0 trong 4 tháng.",
       videos: [
         "https://www.facebook.com/reel/2078517035904259/#wide",
         "https://www.facebook.com/reel/1188495385611624/",
@@ -371,6 +371,8 @@ window.PORTFOLIO = {
         "https://www.facebook.com/reel/1546622922672113/"
       ],
       result: "15.739 lượt xem (100% organic) và 196 người theo dõi mới sau 4 tháng.",
+      grid: ["assets/vnmb-fb-1.jpg", "assets/vnmb-fb-2.jpg", "assets/vnmb-fb-3.jpg", "assets/vnmb-fb-4.jpg", "assets/vnmb-fb-5.jpg", "assets/vnmb-fb-6.jpg", "assets/vnmb-fb-7.jpg", "assets/vnmb-fb-8.jpg", "assets/vnmb-fb-9.jpg"],
+      square: true,
       caption: "",
       kpis: [
         { value: "15.739", label: "lượt xem", note: "100% organic" },
@@ -390,7 +392,7 @@ window.PORTFOLIO = {
       role: "Facebook · Instagram",
       period: "10/2024 – 06/2025",
       tint: "#FFF1E6", ink: "#E8590C",
-      context: "Ứng dụng viết nhật ký. Mình xây dựng fanpage từ đầu.",
+      context: "Ứng dụng viết nhật ký. Xây dựng fanpage từ đầu.",
       videos: [
         "https://www.instagram.com/reel/DCeM8MCyGie/",
         "https://www.instagram.com/reel/DCoiOs2y2XH/",
@@ -432,7 +434,7 @@ window.PORTFOLIO = {
       role: "Sự kiện văn hóa gây quỹ · Facebook, Instagram",
       period: "06/2024 – 09/2024",
       tint: "#F3EEFC", ink: "#6D28D9",
-      context: "Sự kiện văn hóa gây quỹ. Mình viết đề xuất dự án và xây kênh từ đầu.",
+      context: "Sự kiện văn hóa gây quỹ. Viết đề xuất dự án và xây kênh từ đầu.",
       videos: [
         "https://www.tiktok.com/@tohekechuyennuocnam/video/7384107201201310993",
         "https://www.tiktok.com/@tohekechuyennuocnam/video/7390645373980658945",
@@ -468,7 +470,7 @@ window.PORTFOLIO = {
       role: "Cộng tác viên nội dung · Ngày hội Nón Hồng",
       period: "10/2026 – 11/2026",
       tint: "#FDEEF4", ink: "#D6336C",
-      context: "Ngày hội Nón Hồng – Pink Run 2026 của Mạng Lưới Ung Thư Vú Việt Nam (BCNV). Mình làm cộng tác viên nội dung, biên tập và cập nhật hoạt động sự kiện trên TikTok và Facebook.",
+      context: "Ngày hội Nón Hồng – Pink Run 2026 của Mạng Lưới Ung Thư Vú Việt Nam (BCNV). Cộng tác viên nội dung: biên tập và cập nhật hoạt động sự kiện trên TikTok và Facebook.",
       videos: [
         "https://www.tiktok.com/@bcnvietnam/video/7703060402191518994",
         "https://www.tiktok.com/@bcnvietnam/video/7703462957493062930",
@@ -511,6 +513,8 @@ window.PORTFOLIO = {
         "https://www.facebook.com/reel/1896273310983938/"
       ],
       result: "36.444 lượt xem và 563 lượt nhấp link trong mùa Tết 2026.",
+      grid: ["assets/giftet-1.jpg", "assets/giftet-2.jpg", "assets/giftet-3.jpg", "assets/giftet-4.jpg", "assets/giftet-5.jpg", "assets/giftet-6.jpg", "assets/giftet-7.jpg", "assets/giftet-8.jpg", "assets/giftet-9.jpg"],
+      square: true,
       caption: "",
       kpis: [
         { value: "36.444", label: "lượt xem", note: "" },
@@ -526,6 +530,6 @@ window.PORTFOLIO = {
     }
   ],
 
-  about: "Mình làm social media và viết content tiếng Việt, từ B2B (phần mềm, đồng phục doanh nghiệp) tới khách sạn, nghệ thuật và giáo dục. Mình thích tự tay làm trọn một kênh: lên kế hoạch, viết, thiết kế, chụp ảnh, dựng video, rồi đọc số liệu để làm tốt hơn.",
+  about: "Làm social media và viết content tiếng Việt cho nhiều lĩnh vực, từ B2B (phần mềm, đồng phục doanh nghiệp) tới khách sạn, nghệ thuật và giáo dục. Có thể tự làm trọn một kênh: lên kế hoạch, viết, thiết kế, chụp ảnh, dựng video và đọc số liệu để tối ưu.",
   skills: ["Chiến lược nội dung", "Copywriting tiếng Việt", "Content B2B", "Quản lý cộng đồng", "Thiết kế", "Chụp ảnh", "Dựng video", "Meta Business Suite", "Figma · Photoshop · Illustrator", "CapCut · Canva · Lightroom", "Làm việc với xưởng & đối tác", "GitHub"]
 };
