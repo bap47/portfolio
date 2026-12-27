@@ -200,7 +200,8 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 .card.fbv{background:#000}
 .pbox .reel .card.wide{grid-column:span 3;aspect-ratio:auto;height:auto;align-self:stretch}@media (max-width:900px){.pbox .reel .card.wide{grid-column:span 2}}
 .icover{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.12)}.icover img{width:100%;display:block;aspect-ratio:3/2;object-fit:cover;cursor:zoom-in}.feed.sq .gt{aspect-ratio:1}.gt>img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
-.pbar nav a{transition:background .2s,color .2s}.pbar nav a.on{background:var(--pk,#141414);color:#fff}
+.pbar nav a{transition:background .2s,color .2s}.pbar nav a.on{background:color-mix(in srgb,var(--pk,#141414) 13%,#fff);color:var(--pk,#141414)}
+.chs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px}.chs .chl{font-size:13px;font-weight:600;color:var(--muted);margin-right:4px}.chs a{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);color:var(--c);font-weight:600;font-size:14px;text-decoration:none;transition:background .2s,color .2s}.chs a b{font-weight:700}.chs a:hover{background:var(--c);color:#fff}
 .jbn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.14);font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}.jbn.prev{left:max(6px,calc(50% - 620px))}.jbn.next{right:max(6px,calc(50% - 620px))}.jbn[hidden]{display:none}.jb.fr{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}.jb.fl{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 12%)}.jb.fl.fr{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 </style>
 </head>
@@ -208,7 +209,7 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 <nav><div class="wrap"><a class="logo" href="#top">Ngô Thị Tuyết Nhung<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Giới thiệu</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
-<script src="data.js?v=20261227-g2"></script>
+<script src="data.js?v=20261227-h1"></script>
 <script>
 const D=window.PORTFOLIO, $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -266,7 +267,7 @@ D.featured.forEach((p,i)=>{
     <div class="il"><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div>
       <h2 style="color:${p.ink}">${esc(p.name)}</h2><div class="role">${esc(p.role)}</div>
       <p class="ip"><b>Về dự án:</b> ${esc(p.context)}</p>
-      ${p.result?`<p class="ip"><b>Kết quả:</b> ${esc(p.result)}</p>`:""}</div>
+      ${p.result?`<p class="ip"><b>Kết quả:</b> ${esc(p.result)}</p>`:""}${(p.channels||[]).length?`<div class="chs"><span class="chl">Kênh dự án:</span>${p.channels.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener" style="--c:${p.ink}"><b>${esc(c.net)}</b> ${esc(c.label)} ↗</a>`).join("")}</div>`:""}</div>
     <div class="ir">${introRight(p)}</div>
   </div>
   ${vids?`<div class="pg" id="${esc(p.id)}-video"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video · ${esc(p.name)}</h3></div>
