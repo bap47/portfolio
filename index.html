@@ -228,6 +228,11 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 @media (max-width:900px){.hx{grid-template-columns:1fr}}
 .pgh h3 .pgn{font:inherit;font-size:inherit;letter-spacing:inherit;text-transform:none;color:#9a968c;margin:0;padding:0;background:none}
 .hx-ct{display:flex;gap:40px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}.hx-ct div{display:flex;flex-direction:column;gap:4px}.hx-ct span{font-size:12px;color:#8a867c;font-weight:500}.hx-ct a{font-size:16px;font-weight:600;text-decoration:none;color:var(--ink)}.hx-ct a:hover{color:var(--accent)}
+.hx-info{margin-top:64px}.hx-row{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start;padding:26px 0;border-top:1px solid var(--line)}.hx-row:last-child{border-bottom:1px solid var(--line)}
+.hx-lab{font-size:13px;font-weight:600;color:#8a867c;text-transform:uppercase;letter-spacing:.08em;padding-top:4px}
+.hx-br{display:flex;flex-wrap:wrap;gap:10px 34px}.hx-br em{font-style:normal;font-size:18px;font-weight:600;color:#2b2a26}
+.hx-info .hx-skg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.hx-info .hx-skg div{display:flex;flex-direction:column;gap:8px}.hx-info .hx-skg b{font-size:16px;font-weight:700;margin-bottom:2px;color:var(--ink)}.hx-info .hx-skg span{font-size:15px;color:#3a3832}
+@media (max-width:900px){.hx-row{grid-template-columns:1fr;gap:12px}.hx-info .hx-skg{grid-template-columns:1fr 1fr}}
 .feed.g2{grid-template-columns:repeat(2,1fr)!important}
 @media (max-width:900px){.hx{grid-template-columns:1fr;gap:36px;padding-top:32px}.hx-ph{max-width:420px}.hx-t1{left:-8px}.hx-t2{right:-8px}.hx-sk{grid-template-columns:1fr}.hx-skg{grid-template-columns:1fr 1fr}.hx-brands{gap:18px}}
 </style>
@@ -283,12 +288,12 @@ let h=`<header class="hx wrap" id="ve-minh"><div class="hx-l">
 <div class="hx-cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" id="cvHero" href="#">Tải CV</a></div>
 <div class="hx-ct"><div><span>Email</span><a href="mailto:${esc(D.email)}">${esc(D.email)}</a></div><div><span>Điện thoại</span><a href="tel:${esc((D.phone||"").replace(/\s/g,""))}">${esc(D.phone)}</a></div></div></div>
 <div class="hx-ph"><img src="assets/avatar.jpg" alt="Ngô Thị Tuyết Nhung"></div></header>
-<div class="wrap hx-brands"><span>Đã làm cùng</span><em>SNDQ</em><em>Bosch</em><em>TrueFit Uniform</em><em>MK Two Hotel</em><em>Gridify</em><em>Vietnam Marching Band</em><em>Pink Run 2026</em></div>
-<div class="wrap hx-sk"><div class="hx-skl">Thế mạnh</div><div class="hx-skg">
+<div class="wrap hx-info"><div class="hx-row"><span class="hx-lab">Đã làm cùng</span><div class="hx-br"><em>SNDQ</em><em>Bosch</em><em>TrueFit Uniform</em><em>MK Two Hotel</em><em>Gridify</em><em>Vietnam Marching Band</em><em>Pink Run 2026</em></div></div>
+<div class="hx-row"><span class="hx-lab">Thế mạnh</span><div class="hx-skg">
 <div><b>Nội dung &amp; kênh</b><span>Chiến lược nội dung</span><span>Content B2B</span><span>Quản lý cộng đồng</span><span>Làm việc với xưởng &amp; đối tác</span></div>
 <div><b>Sản xuất</b><span>Dựng video ngắn</span><span>Chụp ảnh</span><span>Thiết kế &amp; nhận diện</span></div>
-<div><b>Công cụ</b><span>Meta Business Suite</span><span>Figma · Photoshop · Illustrator</span><span>CapCut · Canva · Lightroom</span><span>GitHub</span></div>
-</div></div>
+<div><b>Công cụ</b><span>Meta Business Suite</span><span>Figma, Photoshop, Illustrator</span><span>CapCut, Canva, Lightroom</span><span>GitHub</span></div>
+</div></div></div>
 <div class="wrap hx-bridge"><h2>Dự án đã làm</h2><p>${D.featured.length} dự án thật, mỗi dự án gồm hình ảnh, video và số liệu. Chọn tên dự án bên dưới để xem nhanh.</p></div>
 <div id="du-an" class="jumpbar"><div class="wrap jb"><span class="jbl">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}" data-id="${esc(p.id)}"><span class="n">${String(i+1).padStart(2,"0")}</span>${esc(p.name)}</a>`).join("")}</div></div>`;
 
