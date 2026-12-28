@@ -226,7 +226,7 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 .hx-bridge{padding-top:48px}.hx-bridge h2{font-family:Blona,serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1.05;margin-bottom:12px}.hx-bridge p{font-size:17px;color:#55524a;max-width:640px}
 .hx-bridge+.jumpbar{margin-top:28px}
 @media (max-width:900px){.hx{grid-template-columns:1fr}}
-.pgh h3 .pgn{font:inherit;font-size:inherit;letter-spacing:inherit;text-transform:none;color:#9a968c;margin:0;padding:0;background:none}
+.pgh h3 .pgn{font:inherit;font-size:inherit;letter-spacing:inherit;text-transform:none;margin:0;padding:0;background:none}
 .hx-ct{display:flex;gap:40px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}.hx-ct div{display:flex;flex-direction:column;gap:4px}.hx-ct span{font-size:12px;color:#8a867c;font-weight:500}.hx-ct a{font-size:16px;font-weight:600;text-decoration:none;color:var(--ink)}.hx-ct a:hover{color:var(--accent)}
 .hx-info{margin-top:64px}.hx-row{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start;padding:26px 0;border-top:1px solid var(--line)}.hx-row:last-child{border-bottom:1px solid var(--line)}
 .hx-lab{font-size:13px;font-weight:600;color:#8a867c;text-transform:uppercase;letter-spacing:.08em;padding-top:4px}
@@ -323,10 +323,10 @@ D.featured.forEach((p,i)=>{
       ${p.result?`<p class="ip"><b>Kết quả:</b> ${esc(p.result)}</p>`:""}${(p.channels||[]).length?`<div class="chs"><span class="chl">Kênh dự án:</span>${p.channels.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener" style="--c:${p.ink}"><b>${esc(c.net)}</b> ${esc(c.label)} ↗</a>`).join("")}</div>`:""}</div>
     <div class="ir">${introRight(p)}</div>
   </div>
-  ${vids?`<div class="pg" id="${esc(p.id)}-video"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video <span class="pgn">${esc(p.name)}</span></h3></div>
+  ${vids?`<div class="pg" id="${esc(p.id)}-video"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video <span class="pgn" style="color:${p.ink}">${esc(p.name)}</span></h3></div>
   <div class="stage" style="background:${p.tint}"><div class="reel">${vids}</div></div></div>`:""}
   ${p.caption?`<p class="quote">“${esc(p.caption)}”</p><small>Caption tiêu biểu · ${esc(p.name)}</small>`:""}
-  <div class="pg" id="${esc(p.id)}-so-lieu"><div class="pgh"><span style="color:${p.ink}">trang ${vids?3:2}</span><h3>Số liệu <span class="pgn">${esc(p.name)}</span></h3></div>
+  <div class="pg" id="${esc(p.id)}-so-lieu"><div class="pgh"><span style="color:${p.ink}">trang ${vids?3:2}</span><h3>Số liệu <span class="pgn" style="color:${p.ink}">${esc(p.name)}</span></h3></div>
   <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b style="color:${p.ink}">${esc(k.value)}</b><div class="l">${esc(k.label)}</div><div class="n">${esc(k.note)}</div></div>`).join("")}</div>
   <div class="split"><div class="shots">${(p.shots||[]).map(shotBtn).join("")}</div>
   <div class="did"><h4>Công việc đã thực hiện</h4><ul>${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div></div></div>
