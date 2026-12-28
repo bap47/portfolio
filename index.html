@@ -233,6 +233,20 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 .hx-br{display:flex;flex-wrap:wrap;gap:10px 34px}.hx-br em{font-style:normal;font-size:18px;font-weight:600;color:#2b2a26}
 .hx-info .hx-skg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.hx-info .hx-skg div{display:flex;flex-direction:column;gap:8px}.hx-info .hx-skg b{font-size:16px;font-weight:700;margin-bottom:2px;color:var(--ink)}.hx-info .hx-skg span{font-size:15px;color:#3a3832}
 @media (max-width:900px){.hx-row{grid-template-columns:1fr;gap:12px}.hx-info .hx-skg{grid-template-columns:1fr 1fr}}
+.hx-info{margin-top:56px;display:flex;flex-direction:column;gap:28px}
+.hx-info .hx-row{border:0;padding:0;display:block}
+.hx-info .hx-row:first-child{background:#F6F5F2;border-radius:20px;padding:22px 28px;display:flex;align-items:center;gap:32px}
+.hx-info .hx-row:first-child .hx-lab{padding:0;white-space:nowrap}
+.hx-info .hx-br{gap:8px 30px;align-items:center}.hx-info .hx-br em{font-size:17px;color:#3a3832}
+.hx-info .hx-row:last-child .hx-lab{display:block;margin-bottom:14px}
+.hx-info .hx-skg{gap:16px}
+.hx-info .hx-skg>div{background:#F6F5F2;border-radius:20px;padding:24px 26px;gap:0}
+.hx-info .hx-skg b{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.hx-info .hx-skg b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.hx-info .hx-skg>div:nth-child(1){--c:#D2382B}.hx-info .hx-skg>div:nth-child(2){--c:#2B4BC9}.hx-info .hx-skg>div:nth-child(3){--c:#F2A900}
+.hx-info .hx-skg span{padding:10px 0;border-top:1px solid #e7e3da;font-size:15px;color:#2b2a26}
+.hx-bridge p{max-width:none}
+@media (max-width:900px){.hx-info .hx-row:first-child{flex-direction:column;align-items:flex-start;gap:12px}.hx-info .hx-skg{grid-template-columns:1fr}}
 .feed.g2{grid-template-columns:repeat(2,1fr)!important}
 @media (max-width:900px){.hx{grid-template-columns:1fr;gap:36px;padding-top:32px}.hx-ph{max-width:420px}.hx-t1{left:-8px}.hx-t2{right:-8px}.hx-sk{grid-template-columns:1fr}.hx-skg{grid-template-columns:1fr 1fr}.hx-brands{gap:18px}}
 </style>
