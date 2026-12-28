@@ -221,6 +221,12 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 .hx-skl{font-size:13px;color:#8a867c;font-weight:500;padding-top:3px}
 .hx-skg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .hx-skg div{display:flex;flex-direction:column;gap:8px}.hx-skg b{font-size:15px;font-weight:700;margin-bottom:4px}.hx-skg span{font-size:15px;color:#55524a}
+.hx{grid-template-columns:.85fr 1.15fr}.hx-ph{order:-1}
+.hx-sk{padding-bottom:40px}
+.hx-bridge{padding-top:48px}.hx-bridge h2{font-family:Blona,serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1.05;margin-bottom:12px}.hx-bridge p{font-size:17px;color:#55524a;max-width:640px}
+.hx-bridge+.jumpbar{margin-top:28px}
+@media (max-width:900px){.hx{grid-template-columns:1fr}}
+.pgn{color:#9a968c}
 .feed.g2{grid-template-columns:repeat(2,1fr)!important}
 @media (max-width:900px){.hx{grid-template-columns:1fr;gap:36px;padding-top:32px}.hx-ph{max-width:420px}.hx-t1{left:-8px}.hx-t2{right:-8px}.hx-sk{grid-template-columns:1fr}.hx-skg{grid-template-columns:1fr 1fr}.hx-brands{gap:18px}}
 </style>
@@ -275,13 +281,14 @@ let h=`<header class="hx wrap" id="ve-minh"><div class="hx-l">
 <h1 class="hx-name">Ngô Thị<br>Tuyết Nhung</h1>
 <p class="hx-st">Lên ý tưởng, <b>quay dựng</b> và <b>vận hành kênh social</b> cho thương hiệu: phần mềm B2B ở Bỉ, đồng phục, khách sạn, sự kiện và các ban nhạc kèn.</p>
 <div class="hx-cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" id="cvHero" href="#">Tải CV</a><a class="hx-mail" href="mailto:${esc(D.email)}">${esc(D.email)}</a></div></div>
-<div class="hx-ph"><img src="assets/avatar.jpg" alt="Ngô Thị Tuyết Nhung"><div class="hx-tag hx-t2"><b>+146%</b>lượt xem Instagram · <i style="color:#2B4BC9">SNDQ</i></div></div></header>
+<div class="hx-ph"><img src="assets/avatar.jpg" alt="Ngô Thị Tuyết Nhung"></div></header>
 <div class="wrap hx-brands"><span>Đã làm cùng</span><em>SNDQ</em><em>Bosch</em><em>TrueFit Uniform</em><em>MK Two Hotel</em><em>Gridify</em><em>Vietnam Marching Band</em><em>Pink Run 2026</em></div>
 <div class="wrap hx-sk"><div class="hx-skl">Thế mạnh</div><div class="hx-skg">
 <div><b>Nội dung &amp; kênh</b><span>Chiến lược nội dung</span><span>Content B2B</span><span>Quản lý cộng đồng</span><span>Làm việc với xưởng &amp; đối tác</span></div>
 <div><b>Sản xuất</b><span>Dựng video ngắn</span><span>Chụp ảnh</span><span>Thiết kế &amp; nhận diện</span></div>
 <div><b>Công cụ</b><span>Meta Business Suite</span><span>Figma · Photoshop · Illustrator</span><span>CapCut · Canva · Lightroom</span><span>GitHub</span></div>
 </div></div>
+<div class="wrap hx-bridge"><h2>Dự án đã làm</h2><p>${D.featured.length} dự án thật, mỗi dự án gồm hình ảnh, video và số liệu. Chọn tên dự án bên dưới để xem nhanh.</p></div>
 <div id="du-an" class="jumpbar"><div class="wrap jb"><span class="jbl">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}" data-id="${esc(p.id)}"><span class="n">${String(i+1).padStart(2,"0")}</span>${esc(p.name)}</a>`).join("")}</div></div>`;
 
 D.featured.forEach((p,i)=>{
@@ -295,10 +302,10 @@ D.featured.forEach((p,i)=>{
       ${p.result?`<p class="ip"><b>Kết quả:</b> ${esc(p.result)}</p>`:""}${(p.channels||[]).length?`<div class="chs"><span class="chl">Kênh dự án:</span>${p.channels.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener" style="--c:${p.ink}"><b>${esc(c.net)}</b> ${esc(c.label)} ↗</a>`).join("")}</div>`:""}</div>
     <div class="ir">${introRight(p)}</div>
   </div>
-  ${vids?`<div class="pg" id="${esc(p.id)}-video"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video · ${esc(p.name)}</h3></div>
+  ${vids?`<div class="pg" id="${esc(p.id)}-video"><div class="pgh"><span style="color:${p.ink}">trang 2</span><h3>Video <span class="pgn">${esc(p.name)}</span></h3></div>
   <div class="stage" style="background:${p.tint}"><div class="reel">${vids}</div></div></div>`:""}
   ${p.caption?`<p class="quote">“${esc(p.caption)}”</p><small>Caption tiêu biểu · ${esc(p.name)}</small>`:""}
-  <div class="pg" id="${esc(p.id)}-so-lieu"><div class="pgh"><span style="color:${p.ink}">trang ${vids?3:2}</span><h3>Số liệu · ${esc(p.name)}</h3></div>
+  <div class="pg" id="${esc(p.id)}-so-lieu"><div class="pgh"><span style="color:${p.ink}">trang ${vids?3:2}</span><h3>Số liệu <span class="pgn">${esc(p.name)}</span></h3></div>
   <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b style="color:${p.ink}">${esc(k.value)}</b><div class="l">${esc(k.label)}</div><div class="n">${esc(k.note)}</div></div>`).join("")}</div>
   <div class="split"><div class="shots">${(p.shots||[]).map(shotBtn).join("")}</div>
   <div class="did"><h4>Công việc đã thực hiện</h4><ul>${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div></div></div>
