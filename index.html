@@ -227,6 +227,7 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 .hx-bridge+.jumpbar{margin-top:28px}
 @media (max-width:900px){.hx{grid-template-columns:1fr}}
 .pgh h3 .pgn{font:inherit;font-size:inherit;letter-spacing:inherit;text-transform:none;color:#9a968c;margin:0;padding:0;background:none}
+.hx-ct{display:flex;gap:40px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}.hx-ct div{display:flex;flex-direction:column;gap:4px}.hx-ct span{font-size:12px;color:#8a867c;font-weight:500}.hx-ct a{font-size:16px;font-weight:600;text-decoration:none;color:var(--ink)}.hx-ct a:hover{color:var(--accent)}
 .feed.g2{grid-template-columns:repeat(2,1fr)!important}
 @media (max-width:900px){.hx{grid-template-columns:1fr;gap:36px;padding-top:32px}.hx-ph{max-width:420px}.hx-t1{left:-8px}.hx-t2{right:-8px}.hx-sk{grid-template-columns:1fr}.hx-skg{grid-template-columns:1fr 1fr}.hx-brands{gap:18px}}
 </style>
@@ -277,10 +278,10 @@ function introRight0(p){
 const shotBtn=s=>`<button class="shot" data-src="${esc(s.src)}" data-label="${esc(s.label)}"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.shot').remove()"><span>${esc(s.label)}</span></button>`;
 
 let h=`<header class="hx wrap" id="ve-minh"><div class="hx-l">
-<div class="hx-hi"><span class="hx-dot"></span>Đang nhận dự án Social Media &amp; Content</div>
 <h1 class="hx-name">Ngô Thị<br>Tuyết Nhung</h1>
 <p class="hx-st">Lên ý tưởng, <b>quay dựng</b> và <b>vận hành kênh social</b> cho thương hiệu: phần mềm B2B ở Bỉ, đồng phục, khách sạn, sự kiện và các ban nhạc kèn.</p>
-<div class="hx-cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" id="cvHero" href="#">Tải CV</a><a class="hx-mail" href="mailto:${esc(D.email)}">${esc(D.email)}</a></div></div>
+<div class="hx-cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" id="cvHero" href="#">Tải CV</a></div>
+<div class="hx-ct"><div><span>Email</span><a href="mailto:${esc(D.email)}">${esc(D.email)}</a></div><div><span>Điện thoại</span><a href="tel:${esc((D.phone||"").replace(/\s/g,""))}">${esc(D.phone)}</a></div></div></div>
 <div class="hx-ph"><img src="assets/avatar.jpg" alt="Ngô Thị Tuyết Nhung"></div></header>
 <div class="wrap hx-brands"><span>Đã làm cùng</span><em>SNDQ</em><em>Bosch</em><em>TrueFit Uniform</em><em>MK Two Hotel</em><em>Gridify</em><em>Vietnam Marching Band</em><em>Pink Run 2026</em></div>
 <div class="wrap hx-sk"><div class="hx-skl">Thế mạnh</div><div class="hx-skg">
