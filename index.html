@@ -203,13 +203,33 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 .pbar nav a{transition:background .2s,color .2s}.pbar nav a.on{background:color-mix(in srgb,var(--pk,#141414) 13%,#fff);color:var(--pk,#141414)}
 .chs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px}.chs .chl{font-size:13px;font-weight:600;color:var(--muted);margin-right:4px}.chs a{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);color:var(--c);font-weight:600;font-size:14px;text-decoration:none;transition:background .2s,color .2s}.chs a b{font-weight:700}.chs a:hover{background:var(--c);color:#fff}
 .jbn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.14);font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}.jbn.prev{left:max(6px,calc(50% - 620px))}.jbn.next{right:max(6px,calc(50% - 620px))}.jbn[hidden]{display:none}.jb.fr{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}.jb.fl{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 12%)}.jb.fl.fr{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+/* Hero mới */
+.hx{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;padding-top:56px;padding-bottom:0}
+.hx-hi{font-size:15px;color:#6d6a62;font-weight:500;display:flex;align-items:center;gap:10px}
+.hx-dot{width:9px;height:9px;border-radius:50%;background:#2fb35a;box-shadow:0 0 0 4px #2fb35a22}
+.hx-name{font-family:Blona,serif;font-weight:400;font-size:clamp(64px,8vw,112px);line-height:1.08;letter-spacing:-.01em;margin:14px 0 22px}
+.hx-st{font-size:clamp(18px,1.6vw,22px);line-height:1.55;color:#3a3832;max-width:560px}.hx-st b{color:var(--ink);font-weight:600}
+.hx-cta{display:flex;gap:12px;margin-top:34px;align-items:center;flex-wrap:wrap}
+.hx-mail{font-size:14px;color:#6d6a62;margin-left:8px;text-underline-offset:3px}
+.hx-ph{position:relative}.hx-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;display:block}
+.hx-tag{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 12px 30px rgba(0,0,0,.12);font-size:13px;color:#6d6a62;line-height:1.35}
+.hx-tag b{display:block;font-size:22px;color:var(--ink);font-weight:700}.hx-tag i{font-style:normal;font-weight:600}
+.hx-t1{left:-44px;bottom:70px;transform:rotate(-3deg)}.hx-t2{right:-26px;top:46px;transform:rotate(3deg)}
+.hx-brands{margin-top:72px;padding-top:26px;padding-bottom:26px;border-top:1px solid var(--line);display:flex;gap:34px;align-items:baseline;flex-wrap:wrap}
+.hx-brands span{font-size:13px;color:#8a867c;font-weight:500}.hx-brands em{font-style:normal;font-size:19px;font-weight:600;color:#4a473f}
+.hx-sk{display:grid;grid-template-columns:160px 1fr;gap:24px;padding-top:30px;padding-bottom:64px;border-top:1px solid var(--line)}
+.hx-skl{font-size:13px;color:#8a867c;font-weight:500;padding-top:3px}
+.hx-skg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.hx-skg div{display:flex;flex-direction:column;gap:8px}.hx-skg b{font-size:15px;font-weight:700;margin-bottom:4px}.hx-skg span{font-size:15px;color:#55524a}
+.feed.g2{grid-template-columns:repeat(2,1fr)!important}
+@media (max-width:900px){.hx{grid-template-columns:1fr;gap:36px;padding-top:32px}.hx-ph{max-width:420px}.hx-t1{left:-8px}.hx-t2{right:-8px}.hx-sk{grid-template-columns:1fr}.hx-skg{grid-template-columns:1fr 1fr}.hx-brands{gap:18px}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="#top">Ngô Thị Tuyết Nhung<span>.</span></a><div class="links"><a href="#du-an">Dự án</a><a href="#ve-minh">Giới thiệu</a><a class="btn dark" id="cvTop" href="#">Tải CV</a></div></div></nav>
 <main id="top"></main>
 <div class="lb" id="lb"><img alt=""><p></p></div>
-<script src="data.js?v=20261227-h7"></script>
+<script src="data.js?v=20261228-i1"></script>
 <script>
 const D=window.PORTFOLIO, $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -238,7 +258,7 @@ const igOf=u=>{const m=String(u).match(/instagram\.com\/(?:[^/]+\/)?(p|reel|tv)\
 function introRight(p){
   if(p.cover) return `<figure class="icover"><img src="${esc(p.cover)}" alt="${esc(p.name)}" loading="lazy" data-lb></figure>`;
   const imgs=(p.grid||[]).filter(u=>/\.(jpe?g|png|webp)(\?|$)/i.test(u));
-  if(imgs.length>=3){const n=imgs.length>=9?9:imgs.length>=6?6:3; return `<div class="feed${p.square?" sq":""}">${imgs.slice(0,n).map(u=>`<span class="gt"><img loading="lazy" src="${esc(u)}" alt="" data-lb></span>`).join("")}</div>`}
+  if(imgs.length>=3){const n=imgs.length>=9?9:imgs.length>=6?6:imgs.length==4?4:3; return `<div class="feed${p.square?" sq":""}${n==4?" g2":""}">${imgs.slice(0,n).map(u=>`<span class="gt"><img loading="lazy" src="${esc(u)}" alt="" data-lb></span>`).join("")}</div>`}
   const h=introRight0(p); return p.square?h.replace('class="feed"','class="feed sq"'):h;
 }
 function introRight0(p){
@@ -250,13 +270,18 @@ function introRight0(p){
 }
 const shotBtn=s=>`<button class="shot" data-src="${esc(s.src)}" data-label="${esc(s.label)}"><img src="${esc(s.src)}" alt="${esc(s.label)}" loading="lazy" onerror="this.closest('.shot').remove()"><span>${esc(s.label)}</span></button>`;
 
-let h=`<header class="hero wrap"><div class="eyebrow">Portfolio · Social Media &amp; Content</div>
-<h1 class="fit">${esc(D.fullName)} — <em>Social Media</em> &amp; Content.</h1>
-<div class="hgrid" id="ve-minh"><figure class="me"><img src="assets/avatar.jpg" alt="Ngô Thị Tuyết Nhung" onerror="this.closest('.me').classList.add('noimg')"></figure>
-<div class="htext"><p class="lead">${esc(D.about)}</p>
-<div class="pills">${D.skills.map(s=>`<span>${esc(s)}</span>`).join("")}</div>
-<div class="cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" id="cvHero" href="#">Tải CV</a></div></div></div>
-<div class="stats">${D.heroStats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div></header>
+let h=`<header class="hx wrap" id="ve-minh"><div class="hx-l">
+<div class="hx-hi"><span class="hx-dot"></span>Đang nhận dự án Social Media &amp; Content</div>
+<h1 class="hx-name">Ngô Thị<br>Tuyết Nhung</h1>
+<p class="hx-st">Lên ý tưởng, <b>quay dựng</b> và <b>vận hành kênh social</b> cho thương hiệu: phần mềm B2B ở Bỉ, đồng phục, khách sạn, sự kiện và các ban nhạc kèn.</p>
+<div class="hx-cta"><a class="btn red" href="#du-an">Xem dự án</a><a class="btn" id="cvHero" href="#">Tải CV</a><a class="hx-mail" href="mailto:${esc(D.email)}">${esc(D.email)}</a></div></div>
+<div class="hx-ph"><img src="assets/avatar.jpg" alt="Ngô Thị Tuyết Nhung"><div class="hx-tag hx-t2"><b>+146%</b>lượt xem Instagram · <i style="color:#2B4BC9">SNDQ</i></div><div class="hx-tag hx-t1"><b>1,45 triệu view</b>5 clip TikTok · <i style="color:#007BC0">Bosch</i></div></div></header>
+<div class="wrap hx-brands"><span>Đã làm cùng</span><em>SNDQ</em><em>Bosch</em><em>TrueFit Uniform</em><em>MK Two Hotel</em><em>Gridify</em><em>Vietnam Marching Band</em><em>Pink Run 2026</em></div>
+<div class="wrap hx-sk"><div class="hx-skl">Thế mạnh</div><div class="hx-skg">
+<div><b>Nội dung &amp; kênh</b><span>Chiến lược nội dung</span><span>Content B2B</span><span>Quản lý cộng đồng</span><span>Làm việc với xưởng &amp; đối tác</span></div>
+<div><b>Sản xuất</b><span>Dựng video ngắn</span><span>Chụp ảnh</span><span>Thiết kế &amp; nhận diện</span></div>
+<div><b>Công cụ</b><span>Meta Business Suite</span><span>Figma · Photoshop · Illustrator</span><span>CapCut · Canva · Lightroom</span><span>GitHub</span></div>
+</div></div>
 <div id="du-an" class="jumpbar"><div class="wrap jb"><span class="jbl">Dự án</span>${D.featured.map((p,i)=>`<a href="#${esc(p.id)}" data-id="${esc(p.id)}"><span class="n">${String(i+1).padStart(2,"0")}</span>${esc(p.name)}</a>`).join("")}</div></div>`;
 
 D.featured.forEach((p,i)=>{
