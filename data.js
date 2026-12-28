@@ -292,22 +292,18 @@ window.PORTFOLIO = {
       name: "Đội thành viên Vietnam Marching Band",
       role: "Thiết kế logo · Quản lý team social",
       period: "11/2023 – 11/2025",
-      tint: "#EEF0FB", ink: "#3730A3",
+      tint: "#FBEDED", ink: "#B91C2C",
       context: "Thiết kế logo nhận diện cho 4 đội Marching Band thành viên của Vietnam Marching Band, đồng thời quản lý các bạn phụ trách team làm social cho từng đội.",
       videos: [],
       result: "",
-      cover: "assets/team-logos.jpg",
+      grid: ["assets/team-pct-logo.jpg", "assets/team-tvd-logo.jpg", "assets/team-hieptan-logo.jpg", "assets/team-ch-logo.jpg"],
+      square: true,
       caption: "",
       kpis: [
         { value: "4", label: "đội thành viên", note: "Phan Chu Trinh · Tô Vĩnh Diện · Hiệp Tân · Chánh Hưng" },
         { value: "4", label: "bộ logo nhận diện", note: "11/2023 – 11/2025" }
       ],
-      shots: [
-        { src: "assets/team-pct-logo.jpg", label: "Phan Chu Trinh Kids Marching Band · T11/2023" },
-        { src: "assets/team-tvd-logo.jpg", label: "Tô Vĩnh Diện Kids Marching Band · T10/2024" },
-        { src: "assets/team-hieptan-logo.jpg", label: "Hiệp Tân Kids Marching Band · T9/2025" },
-        { src: "assets/team-ch-logo.jpg", label: "Chánh Hưng Marching Band · T11/2025" }
-      ],
+      shots: [],
       did: [
         "Thiết kế logo nhận diện cho từng đội",
         "Quản lý các bạn phụ trách team làm social của các đội"
