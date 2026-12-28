@@ -247,6 +247,7 @@ section.proj .pbar{position:sticky;top:131px;z-index:8}.pg{scroll-margin-top:190
 .hx-info .hx-skg span{padding:10px 0;border-top:1px solid #e7e3da;font-size:15px;color:#2b2a26}
 .hx-bridge p{max-width:none}
 @media (max-width:900px){.hx-info .hx-row:first-child{flex-direction:column;align-items:flex-start;gap:12px}.hx-info .hx-skg{grid-template-columns:1fr}}
+.pbar .pbn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:4px 16px 4px 4px;color:#fff}.pbar .pbn i{background:rgba(255,255,255,.22);color:#fff}.pbar .pbn b{color:#fff}
 .feed.g2{grid-template-columns:repeat(2,1fr)!important}
 @media (max-width:900px){.hx{grid-template-columns:1fr;gap:36px;padding-top:32px}.hx-ph{max-width:420px}.hx-t1{left:-8px}.hx-t2{right:-8px}.hx-sk{grid-template-columns:1fr}.hx-skg{grid-template-columns:1fr 1fr}.hx-brands{gap:18px}}
 </style>
@@ -314,7 +315,7 @@ let h=`<header class="hx wrap" id="ve-minh"><div class="hx-l">
 D.featured.forEach((p,i)=>{
   const vids=(p.videos||p.media||[]).map(embed).join("");
   h+=`<section class="proj" id="${esc(p.id)}"><div class="wrap">
-  <div class="pbox" style="background:${p.tint}"><div class="pbar"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i><b>${esc(p.name)}</b><nav><a href="#${esc(p.id)}">Giới thiệu</a>${vids?`<a href="#${esc(p.id)}-video">Video</a>`:""}<a href="#${esc(p.id)}-so-lieu">Số liệu</a></nav></div>
+  <div class="pbox" style="background:${p.tint}"><div class="pbar"><span class="pbn" style="background:${p.ink}"><i>${String(i+1).padStart(2,"0")}</i><b>${esc(p.name)}</b></span><nav><a href="#${esc(p.id)}">Giới thiệu</a>${vids?`<a href="#${esc(p.id)}-video">Video</a>`:""}<a href="#${esc(p.id)}-so-lieu">Số liệu</a></nav></div>
   <div class="intro" style="background:${p.tint}">
     <div class="il"><div class="tag"><i style="background:${p.ink}">${String(i+1).padStart(2,"0")}</i>${esc(p.period)}</div>
       <h2 style="color:${p.ink}">${esc(p.name)}</h2><div class="role">${esc(p.role)}</div>
@@ -396,7 +397,7 @@ document.querySelectorAll(".pg .reel").forEach(r=>{
   const h=st.closest(".pg")?.querySelector(".pgh"); if(h){const c=document.createElement("span");c.className="rcount";c.textContent=n+" video · bấm mũi tên hoặc kéo ngang để xem thêm";h.appendChild(c)}
 });
 /* Thanh dự án: đánh dấu trang đang xem khi lướt */
-(()=>{const bars=[...document.querySelectorAll("section.proj")].map(sec=>{const bar=sec.querySelector(".pbar"); if(!bar) return null; const links=[...bar.querySelectorAll("nav a")]; const tg=links.map(a=>document.getElementById(decodeURIComponent((a.getAttribute("href")||"").slice(1)))); const i=bar.querySelector("i"); if(i) bar.style.setProperty("--pk",getComputedStyle(i).backgroundColor); return {links,tg}}).filter(Boolean);
+(()=>{const bars=[...document.querySelectorAll("section.proj")].map(sec=>{const bar=sec.querySelector(".pbar"); if(!bar) return null; const links=[...bar.querySelectorAll("nav a")]; const tg=links.map(a=>document.getElementById(decodeURIComponent((a.getAttribute("href")||"").slice(1)))); const i=bar.querySelector(".pbn")||bar.querySelector("i"); if(i) bar.style.setProperty("--pk",getComputedStyle(i).backgroundColor); return {links,tg}}).filter(Boolean);
 const upd=()=>{const y=Math.min(320,innerHeight*.4); bars.forEach(b=>{let k=0; b.tg.forEach((t,j)=>{if(t&&t.getBoundingClientRect().top<=y) k=j}); b.links.forEach((a,j)=>a.classList.toggle("on",j===k))})};
 addEventListener("scroll",upd,{passive:true}); addEventListener("resize",upd); upd();})();
 /* Thanh chọn dự án: mũi tên + mờ hai đầu để biết còn dự án, tự cuộn tới dự án đang xem */
